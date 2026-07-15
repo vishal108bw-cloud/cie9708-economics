@@ -7,11 +7,13 @@ Personal revision site. Plain HTML/CSS/JS — no build step, no backend.
 From `C:\economics`:
 
 ```
-npx http-server site -p 8098
+npx http-server docs -p 8098
 ```
 
-(or any static server — `npx serve site` works too). Open http://localhost:8098.
-Opening `site/index.html` directly via file:// also works since all data is loaded as plain script tags.
+(or any static server — `npx serve docs` works too). Open http://localhost:8098.
+Opening `docs/index.html` directly via file:// also works since all data is loaded as plain script tags.
+
+Also live on GitHub Pages, served straight from this `docs/` folder on `main`.
 
 ## Structure
 

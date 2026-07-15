@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import fitz; print\\('pymupdf', fitz.__doc__\\)\" 2>$null)",
+      "PowerShell(python -c \"import pdfplumber; print\\('pdfplumber ok'\\)\" 2>$null)",
+      "PowerShell(python --version)"
+    ]
+  }
+}
