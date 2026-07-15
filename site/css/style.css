@@ -1,0 +1,175 @@
+/* CIE 9708 A Level study site */
+:root {
+  --bg: #fafaf8;
+  --panel: #ffffff;
+  --ink: #1a2330;
+  --muted: #5b6779;
+  --line: #e3e6ea;
+  --accent: #1e5fa8;      /* definitions / links */
+  --accent-soft: #eaf2fb;
+  --chain: #2a7d5f;       /* reasoning chains */
+  --chain-soft: #edf7f2;
+  --eval: #b03a2e;        /* evaluation */
+  --eval-soft: #fdf0ee;
+  --app: #8a6d1a;         /* application to stimulus */
+  --app-soft: #fdf8e8;
+  --code: #f3f4f6;
+  font-size: 16px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---- layout ---- */
+header.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; gap: 1.4rem;
+  padding: 0.55rem 1.2rem;
+}
+header.topbar .brand { font-weight: 700; font-size: 1.02rem; color: var(--ink); }
+header.topbar .brand span { color: var(--accent); }
+header.topbar nav a { margin-right: 0.9rem; font-size: 0.95rem; color: var(--muted); }
+header.topbar nav a.active { color: var(--accent); font-weight: 600; }
+header.topbar .searchbox { margin-left: auto; }
+header.topbar input[type="search"] {
+  width: 300px; padding: 0.4rem 0.7rem;
+  border: 1px solid var(--line); border-radius: 7px;
+  font-size: 0.92rem; background: var(--bg);
+}
+
+.layout { display: flex; max-width: 1280px; margin: 0 auto; }
+aside.sidebar {
+  width: 300px; flex: none;
+  padding: 1.1rem 0.9rem 3rem 1.1rem;
+  border-right: 1px solid var(--line);
+  position: sticky; top: 52px;
+  height: calc(100vh - 52px);
+  overflow-y: auto;
+  font-size: 0.88rem;
+}
+aside.sidebar h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 1rem 0 0.3rem; }
+aside.sidebar ul { list-style: none; margin: 0 0 0.4rem; padding: 0; }
+aside.sidebar li { margin: 0; }
+aside.sidebar li a {
+  display: block; padding: 0.18rem 0.5rem; border-radius: 5px; color: var(--ink);
+}
+aside.sidebar li a:hover { background: var(--accent-soft); text-decoration: none; }
+aside.sidebar li a.current { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+aside.sidebar details { margin-bottom: 0.15rem; }
+aside.sidebar summary { cursor: pointer; font-weight: 600; padding: 0.22rem 0.3rem; border-radius: 5px; }
+aside.sidebar summary:hover { background: var(--accent-soft); }
+
+main.content { flex: 1; min-width: 0; padding: 1.6rem 2.2rem 5rem; }
+
+/* ---- typography ---- */
+h1.pagetitle { font-size: 1.55rem; margin: 0 0 0.2rem; }
+p.pagesub { color: var(--muted); margin: 0 0 1.6rem; font-size: 0.95rem; }
+
+article.note, article.answer {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.4rem 1.7rem 1.5rem;
+  margin-bottom: 1.6rem;
+  scroll-margin-top: 70px;
+}
+article .refline { font-size: 0.78rem; color: var(--muted); letter-spacing: 0.03em; margin-bottom: 0.25rem; }
+article .refline .badge {
+  display: inline-block; background: var(--accent-soft); color: var(--accent);
+  border-radius: 4px; padding: 0.05rem 0.45rem; font-weight: 600; margin-right: 0.5rem;
+}
+article .refline .badge.macro { background: #f0ebfa; color: #6b4fa1; }
+article h2.itemtitle { font-size: 1.22rem; margin: 0 0 0.8rem; line-height: 1.3; }
+article h3 { font-size: 1.0rem; margin: 1.3rem 0 0.5rem; color: var(--ink); }
+article p { margin: 0.55rem 0; }
+article ul { margin: 0.45rem 0 0.7rem; padding-left: 1.25rem; }
+article li { margin: 0.22rem 0; }
+article table { border-collapse: collapse; margin: 0.8rem 0; font-size: 0.92rem; }
+article th, article td { border: 1px solid var(--line); padding: 0.35rem 0.7rem; text-align: left; }
+article th { background: var(--code); }
+
+/* ---- callouts ---- */
+.def, .evalblock, .appblock, .verdict {
+  border-radius: 8px; padding: 0.7rem 1rem; margin: 0.8rem 0;
+  font-size: 0.96rem;
+}
+.def { background: var(--accent-soft); border-left: 4px solid var(--accent); }
+.def .tag, .evalblock .tag, .appblock .tag, .verdict .tag {
+  display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; margin-bottom: 0.25rem;
+}
+.def .tag { color: var(--accent); }
+.evalblock { background: var(--eval-soft); border-left: 4px solid var(--eval); }
+.evalblock .tag { color: var(--eval); }
+.evalblock ul { margin: 0.2rem 0 0.1rem; }
+.appblock { background: var(--app-soft); border-left: 4px solid var(--app); }
+.appblock .tag { color: var(--app); }
+.verdict { background: #eef3ee; border-left: 4px solid #3d7a3d; }
+.verdict .tag { color: #3d7a3d; }
+
+/* ---- reasoning chain ---- */
+.chain {
+  background: var(--chain-soft);
+  border-radius: 8px; padding: 0.75rem 1rem; margin: 0.8rem 0;
+}
+.chain .tag {
+  display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--chain); margin-bottom: 0.35rem;
+}
+.chain ol { list-style: none; margin: 0; padding: 0; }
+.chain ol li { position: relative; padding: 0.1rem 0 0.1rem 1.35rem; margin: 0; }
+.chain ol li::before {
+  content: "↓"; position: absolute; left: 0.25rem; color: var(--chain); font-weight: 700;
+}
+.chain ol li:first-child::before { content: "▸"; }
+
+/* ---- diagrams ---- */
+figure.diagram {
+  margin: 1.1rem auto; text-align: center; max-width: 560px;
+  background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 0.6rem 0.5rem;
+  overflow-x: auto;
+}
+figure.diagram svg { max-width: 100%; height: auto; }
+figure.diagram figcaption { font-size: 0.83rem; color: var(--muted); margin-top: 0.35rem; }
+
+/* ---- search page ---- */
+.search-results h2 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; }
+.result {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+  padding: 0.7rem 1rem; margin-bottom: 0.6rem;
+}
+.result .kind { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-right: 0.6rem; }
+.result .kind.note { color: var(--chain); }
+.result .kind.question { color: var(--eval); }
+.result a { font-weight: 600; }
+.result .snippet { font-size: 0.86rem; color: var(--muted); margin-top: 0.2rem; }
+.nores { color: var(--muted); font-style: italic; }
+
+/* ---- home ---- */
+.home-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.5rem; }
+.home-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+  padding: 1.3rem 1.5rem; display: block; color: var(--ink);
+}
+.home-card:hover { border-color: var(--accent); text-decoration: none; }
+.home-card h2 { margin: 0 0 0.4rem; font-size: 1.15rem; color: var(--accent); }
+.home-card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+.home-stats { margin-top: 2rem; color: var(--muted); font-size: 0.88rem; }
+
+mark { background: #ffe9a8; padding: 0 0.1em; }
+
+@media (max-width: 900px) {
+  aside.sidebar { display: none; }
+  main.content { padding: 1.2rem 1rem 4rem; }
+  header.topbar input[type="search"] { width: 160px; }
+  .home-grid { grid-template-columns: 1fr; }
+}

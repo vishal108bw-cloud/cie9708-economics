@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9708 A Level Economics — Study Site</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">9708 <span>A Level</span> Economics</span>
+  <nav>
+    <a href="index.html" class="active">Search</a>
+    <a href="notes.html">Notes Library</a>
+    <a href="answers.html">Answer Bank</a>
+  </nav>
+</header>
+<div class="layout">
+  <main class="content" style="max-width:820px;margin:0 auto;">
+    <h1 class="pagetitle">Topic search</h1>
+    <p class="pagesub">Searches the Notes Library and the Answer Bank. Primary = mainly about the topic; secondary = touches on it. Question results link straight to the model answer.</p>
+    <input type="search" id="q" placeholder="e.g. monopsony, Phillips curve, externality tax…" style="width:100%;padding:0.7rem 1rem;font-size:1.05rem;border:1px solid var(--line);border-radius:9px;">
+    <div id="results"></div>
+    <div class="home-grid">
+      <a class="home-card" href="notes.html"><h2>Notes Library</h2><p>One note per A Level syllabus bullet — topics 7–11, with diagrams.</p></a>
+      <a class="home-card" href="answers.html"><h2>Answer Bank</h2><p>Model answers to every unique Paper 4 question, by session and topic.</p></a>
+    </div>
+    <p class="home-stats" id="stats"></p>
+  </main>
+</div>
+<script src="js/diagrams.js"></script>
+<script src="js/render.js"></script>
+<script src="data/syllabus.js"></script>
+<script src="data/notes-7a.js"></script>
+<script src="data/notes-7b.js"></script>
+<script src="data/notes-8.js"></script>
+<script src="data/notes-9.js"></script>
+<script src="data/notes-10.js"></script>
+<script src="data/notes-11.js"></script>
+<script src="data/questions.js"></script>
+<script src="data/answers-m24.js"></script>
+<script src="data/answers-m25.js"></script>
+<script src="data/answers-s24.js"></script>
+<script src="data/answers-s25.js"></script>
+<script src="data/answers-w23.js"></script>
+<script src="data/answers-w24.js"></script>
+<script src="data/answers-w25.js"></script>
+<script src="js/app.js"></script>
+<script>
+  initSearchUI();
+  const params = new URLSearchParams(location.search);
+  if (params.get('q')) { const b = document.getElementById('q'); b.value = params.get('q'); b.dispatchEvent(new Event('input')); }
+  document.getElementById('stats').textContent =
+    `${NOTES.length} notes · ${QUESTIONS.length} unique questions · ${EconDiagrams.keys.length} diagram components`;
+</script>
+</body>
+</html>

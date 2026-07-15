@@ -1,0 +1,7 @@
+# Source past-paper PDFs and personal photos are copyrighted / private study material —
+# keep them local, do not publish to the public GitHub repo. Only the generated site ships.
+*.pdf
+*.jpeg
+*.jpg
+*.png
+node_modules/
