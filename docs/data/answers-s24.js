@@ -5,332 +5,348 @@ Object.assign(window.ANSWERS, {
 "s24a-q1": `
 ## (a) The Gini coefficient and its range [3]
 [def]
-The **Gini coefficient** measures income inequality (less commonly wealth inequality) among a population — derived from the Lorenz curve as area A ÷ area (A+B). It ranges from **0 (perfect equality) to 1 (perfect inequality)** — or 0% to 100%.
+The **Gini coefficient** is a summary measure of income inequality (occasionally wealth inequality) across a population, derived from the Lorenz curve as the area between the line of perfect equality and the Lorenz curve (A) divided by the total area beneath the equality line (A + B): **Gini = A ÷ (A + B)**. It ranges from **0 (perfect equality** — every household has the same income) **to 1 (perfect inequality** — one household has all the income), sometimes expressed as 0–100%.
 [/def]
 ## (b) Absolute vs relative poverty [3]
 [def]
-**Absolute poverty** — an individual lacks the financial means to obtain the commodities needed to sustain life; often expressed as income below a fixed "poverty line" per day (e.g. the World Bank's threshold).
-**Relative poverty** — income low compared with income levels of other groups in the same society (e.g. below a fraction of median income).
+**Absolute poverty** — a condition in which an individual lacks the income to obtain the basic goods needed to sustain life (food, shelter, clothing); usually expressed as income below a fixed "poverty line" per day (e.g. the World Bank's $2.15/day at PPP). It is a fixed, universal survival standard.
+**Relative poverty** — income low *compared with others in the same society* (e.g. below 50–60% of median income); it is defined by social comparison and persists even as a country grows richer.
 [/def]
 ## (c) Does Table 1.1 support the conclusion? [6]
+The claim is that greater income inequality is linked to poor female/male literacy ratios and leads to greater poverty. Testing it against the data:
 [app]
-- **Inequality vs literacy ratio**: the data show the *opposite* of the claim — Brazil has the **highest** Gini (0.53) with the **best** literacy ratio (1.01), while Pakistan has the lowest Gini (0.30) with the worst ratio (0.67). No apparent link between inequality and poor female/male literacy.
-- **Inequality vs poverty**: higher-Gini countries actually show a *lower* % below the poverty line (Brazil 0.53 → 4.2%; Egypt 0.31 → 32.5%). So no support for inequality leading to greater absolute poverty.
-- Five observations cannot establish **cause and effect**, and the table says nothing about *relative* poverty.
+- **Inequality vs literacy ratio**: the data show the *opposite*. Brazil has the **highest** Gini (0.53) yet the **best** literacy ratio (1.01), while Pakistan has the **lowest** Gini (0.30) with the **worst** ratio (0.67). Higher inequality is associated with *better*, not worse, female literacy here.
+- **Inequality vs poverty**: again inverted — the high-Gini countries have *lower* poverty (Brazil 0.53 → 4.2% below the line; Egypt 0.31 → 32.5%). So higher inequality is not linked to greater absolute poverty in this sample.
+- **Causation**: even where a correlation existed, five data points cannot establish cause and effect — many other factors (growth, history, policy) intervene.
+- **Relative poverty**: the table gives absolute-poverty percentages only, so nothing can be said about relative poverty at all.
 [/app]
 [verdict]
-Table 1.1 does not support the conclusion — if anything the correlations run the other way, and correlation would not prove causation regardless.
+Table 1.1 does **not** support the conclusion — the observed associations actually run in the opposite direction, and even those would not prove causation. The evidence contradicts rather than confirms the claimed links.
 [/verdict]
 ## (d) One supply-side policy and one fiscal policy for greater income equality [8]
-**Fiscal policy — more progressive income tax funding transfers:**
+**Fiscal policy — more progressive income tax funding targeted transfers:**
 [chain]
-raise higher-band marginal tax rates
-post-tax incomes at the top fall relative to the bottom
-revenue funds means-tested benefits / public services used most by the poor
-disposable income distribution narrows → Gini falls
+raise marginal tax rates on higher income bands
+post-tax incomes at the top fall relative to those at the bottom
+the revenue funds means-tested benefits and public services (health, education) used most by the poor
+the distribution of disposable income narrows → the Gini falls
 [/chain]
-**Supply-side policy — state investment in education and training (especially female education, per the article):**
+**Supply-side policy — state investment in education and training (especially female education, which the article highlights):**
 [chain]
 low-income groups gain skills and qualifications
-their productivity and MRP rise
-access to higher-paid occupations widens; labour supply to low-paid work falls
-earned income distribution narrows over time — attacks the *cause*, not the symptom
+their productivity and marginal revenue product rise
+access widens to higher-paid occupations; the over-supply of unskilled labour falls, raising unskilled wages
+the distribution of *earned* income narrows over time — attacking the underlying cause, not just the symptom
 [/chain]
 [eval]
-- The fiscal route works quickly but may weaken incentives (Laffer-type effects) and can be evaded; the supply-side route is durable and growth-friendly but slow (a schooling generation) and costly.
-- Combined, they address both current outcomes and the underlying inequality of opportunity the article emphasises.
+- The **fiscal route acts quickly** but may weaken incentives to work, save and invest (a Laffer-type disincentive at high rates) and can be evaded or avoided; it treats the symptom (unequal outcomes) rather than the cause.
+- The **supply-side route is durable and pro-growth** — it raises equality *and* potential output — but is **slow** (a schooling generation to pay off) and costly, with a large opportunity cost and uncertain returns.
+- Combining the two is most effective: the fiscal measure narrows the distribution now, while education tackles the inequality of opportunity the article stresses, so the improvement is sustained rather than dependent on continual redistribution.
+- Effectiveness also depends on the **quality** of provision (poor-quality training wastes resources — government failure) and on complementary factors like labour-market access and discrimination.
 [/eval]
 `,
 
 "s24a-q2": `
 [def]
-**Allocative efficiency** — resources produce the combination of goods consumers value most: P = MC. **Productive efficiency** — output at lowest possible cost: production at minimum AC.
+**Allocative efficiency** — resources are allocated to produce the combination of goods and services consumers value most, achieved where **price = marginal cost** (the value of the last unit to consumers equals the resource cost of producing it). **Productive efficiency** — output is produced at the lowest possible cost, achieved where a firm produces at the **minimum point of its average cost curve** (MC = AC).
 [/def]
 ## Why long-run perfect competition illustrates efficiency
 [chain]
-short-run supernormal profits attract free entry
-market supply rises, price falls until AR = minimum AC
-each firm produces where **P = AR = MR = MC = min AC**
-P = MC → allocative efficiency (last unit valued at exactly its resource cost)
-production at min AC → productive efficiency
-no deadweight loss; consumer + producer surplus maximised
+short-run supernormal profits attract new firms, since entry is free
+market supply rises and price falls until AR = minimum AC
+each firm then produces where P = AR = MR = MC = minimum AC
+P = MC delivers allocative efficiency — the last unit is valued by consumers at exactly its resource cost
+production at minimum AC delivers productive efficiency — no resources are wasted
+the sum of consumer and producer surplus is maximised, with no deadweight loss
 [/chain]
-[diagram:pc {"profit":"normal"} Long-run equilibrium in perfect competition: P = MC at minimum AC]
-Because entry, exit and price-taking force this outcome in every market, the model is the benchmark for efficient allocation in a free market economy.
+[diagram:pc {"profit":"super"} Short-run supernormal profit (P > AC at the profit-maximising output) — the signal that draws in new entrants]
+[diagram:pc {"profit":"normal"} Long-run equilibrium: entry has eliminated supernormal profit; P = MC at minimum AC — both efficiencies achieved simultaneously]
+Because entry, exit and price-taking behaviour force this outcome in every perfectly competitive market, the model serves as the benchmark for efficient resource allocation in a free market.
 ## What prevents efficiency being achieved
-- **Market power** — real markets have differentiation, scale economies and entry barriers; firms price above MC (monopoly/oligopoly) → allocative inefficiency and X-inefficiency.
-- **Externalities** — even competitive markets over-produce goods with external costs and under-produce those with external benefits: private optimum ≠ social optimum.
-- **Public goods** — non-excludability means free-riding: no market forms at all.
-- **Merit/demerit goods and information failure** — consumers misjudge private benefits.
-- **Large indivisible investments** — perfect competition cannot fund industries needing massive capital (natural monopoly conditions).
-Government can respond with regulation, taxation/subsidies, or provision aimed at productive and allocative efficiency.
+- **Market power** — real markets contain product differentiation, economies of scale and entry barriers, so firms (monopoly, oligopoly, monopolistic competition) price above MC → allocative inefficiency, and may not produce at minimum AC → productive and X-inefficiency.
+- **Externalities** — even a competitive market over-produces goods with external costs and under-produces those with external benefits, because private optima diverge from social optima (MSC ≠ MSB).
+- **Public goods** — non-excludability causes free-riding, so no market forms at all: complete market failure.
+- **Merit and demerit goods / imperfect information** — consumers misjudge private benefits, so quantities are wrong even in competitive markets.
+- **Factor immobility** — labour and capital cannot move freely to their most valued use, so resources are stranded.
+- **Large indivisible investment** — industries requiring huge fixed capital (natural monopoly conditions) cannot be supplied by many small competitive firms.
+Government can respond with regulation, taxation, subsidies or public ownership aimed at restoring productive and allocative efficiency.
 [eval]
-- Allocative/productive efficiency are **theoretical constructs** resting on precise marginal calculations that neither firms nor regulators can actually observe.
-- The model's assumptions (homogeneity, perfect information, free entry) never hold fully — the benchmark is unattainable rather than merely violated.
-- Intervention does not guarantee improvement: **government failure** (measurement problems, administrative cost, capture) can leave allocation worse.
-- Perfect competition is also only *statically* efficient — with no supernormal profit, dynamic efficiency (innovation) may be weaker than under imperfect competition.
+- Allocative and productive efficiency are **theoretical constructs** resting on precise marginal calculations and cost allocations that neither firms nor regulators can actually observe.
+- The model's assumptions (homogeneous product, perfect information, free entry) **never fully hold**, so the benchmark is unattainable rather than merely violated.
+- Intervention does not guarantee improvement: **government failure** (measurement error, administrative cost, regulatory capture, political interference) can leave allocation worse than the imperfect market.
+- Perfect competition is only *statically* efficient — with no long-run supernormal profit there are no retained earnings to fund R&D, so it may be **dynamically inefficient**; imperfect markets with supernormal profit may innovate more (the Schumpeterian defence).
 [/eval]
 [verdict]
-Long-run perfect competition earns its role as the efficiency benchmark, but real-world market failures make it unachievable, and neither markets nor governments deliver it perfectly — the practical question is always which imperfection is less costly.
+Long-run perfect competition earns its role as the efficiency benchmark because price-taking and free entry force P = MC = minimum AC. But real-world market failures — market power, externalities, public goods, immobility — make that outcome unattainable, and neither markets nor governments deliver it perfectly. The practical question is therefore never whether perfect efficiency is achieved (it is not) but which imperfection, market or government, is the less costly.
 [/verdict]
 `,
 
 "s24a-q3": `
 [def]
-An **indifference curve** shows combinations of two goods yielding equal utility; the **budget line** shows affordable combinations. A price *rise* pivots the budget line inward. The total price effect splits into a **substitution effect** (relative price change, always negative for a price rise — buy less) and an **income effect** (lower real purchasing power — buy less if normal, more if inferior).
+An **indifference curve** shows all combinations of two goods yielding a consumer equal utility; a **budget line** shows the combinations affordable at given prices and income. A price *rise* pivots the budget line inward. The total effect of the price change (the **price effect**) splits into a **substitution effect** (the good is now relatively dearer, so less is bought — always negative for a price rise) and an **income effect** (real purchasing power has fallen — less is bought if the good is normal, but *more* if it is inferior).
 [/def]
 ## Normal good
 [chain]
-price of X rises → budget line pivots inward
-substitution effect: X relatively dearer → buy less X (a→b along the original IC, via the compensated budget line)
-income effect: real income lower, X normal → buy less X again (b→c)
-both effects reduce demand — quantity falls substantially
+the price of good X rises → the budget line pivots inward
+substitution effect: X is relatively dearer, so the consumer moves along the original indifference curve buying less X (a→b, via a compensated budget line)
+income effect: real income has fallen and X is normal, so demand for X falls further (b→c)
+both effects reduce quantity demanded → demand falls substantially, tracing a firmly downward-sloping demand curve
 [/chain]
-[diagram:indifference {"kind":"normal"} Normal good (shown for a price fall — reverse the arrows for a rise): substitution and income effects reinforce]
+[diagram:indifference {"kind":"normal"} Normal good (shown for a price fall; reverse the arrows for a rise): the substitution effect (a→b) and income effect (b→c) reinforce each other]
 ## Giffen good
 [chain]
-price of X rises → substitution effect still says buy less X
-but X is a strongly inferior staple absorbing much of the budget
-lower real income → buy **more** X (income effect positive for a price rise)
-income effect outweighs substitution → quantity demanded **rises**
-upward-sloping demand curve
+the price of X rises → the substitution effect still says buy less X
+but X is a strongly inferior staple absorbing a large share of a poor consumer's budget
+the fall in real income makes the consumer buy MORE X (a positive income effect for a price rise)
+the income effect outweighs the substitution effect → quantity demanded RISES as price rises
+this produces an upward-sloping demand curve
 [/chain]
-[diagram:indifference {"kind":"giffen"} Giffen good: the perverse income effect dominates the substitution effect]
+[diagram:indifference {"kind":"giffen"} Giffen good: the perverse (dominant) income effect outweighs the substitution effect, so a price change moves demand the "wrong" way]
 ## Assessment of the difference
 [eval]
-- The two goods differ **only in the income effect's direction and size** — the substitution effect works identically in both.
-- The *extent* of the difference depends on the marginal rate of substitution (curvature of the ICs), the share of the budget spent on the good (bigger share → bigger income effect), and the resulting price elasticity of demand.
-- Giffen behaviour requires extreme conditions — a staple with no close substitutes dominating a poor consumer's budget; documented cases are rare, so for almost all real goods the "difference" is one of degree (weaker demand response for inferior goods), not direction.
+- The two goods differ **only in the direction and size of the income effect** — the substitution effect operates identically (against the good) in both cases; it is the income effect that reverses the outcome for a Giffen good.
+- The *extent* of the difference depends on the **share of the budget** spent on the good (a larger share means a larger income effect, making Giffen behaviour possible), the **marginal rate of substitution** (curvature of the indifference curves), and the resulting **price elasticity of demand**.
+- **Giffen goods require extreme, rare conditions** — a staple with no close substitutes dominating a poor household's spending. Documented real-world cases are very scarce, so for almost all goods the practical difference is one of *degree* (inferior goods respond less strongly because the negative income effect partly offsets the substitution effect) rather than a reversal of direction.
+- The analysis assumes rational, consistent consumers with stable preferences — behavioural factors (habit, advertising) may blur the distinction in reality.
 [/eval]
 [verdict]
-Analytically the contrast is stark — demand falls for the normal good, rises for the Giffen good. Practically, Giffen goods are a theoretical curiosity: for the vast majority of goods a price rise cuts demand, differing only in magnitude.
+Analytically the contrast is sharp: a price rise reduces demand for the normal good but *increases* it for the Giffen good, because the dominant income effect reverses the response. In practice, however, Giffen goods are a theoretical curiosity — for the overwhelming majority of goods a price rise cuts demand, and the real difference between a normal and an inferior (non-Giffen) good is only the *magnitude* of the response, not its direction. The extent of any difference is ultimately governed by the size of the income effect relative to the substitution effect.
 [/verdict]
 `,
 
 "s24a-q4": `
 [def]
-**Economic growth** — a rise in real GDP; *actual* growth uses spare capacity, *potential* growth expands capacity itself (LRAS/PPC).
+**Economic growth** — an increase in real GDP over time. *Actual* growth uses up existing spare capacity (a movement toward the production possibility frontier); *potential* growth expands the economy's capacity (an outward shift of the PPC / rightward shift of LRAS).
 [/def]
 ## The case for the argument
 [chain]
-G is a component of AD = C + I + G + (X−M)
-extra government spending raises AD directly
-the **multiplier** amplifies it: income → consumption → further income
-with spare capacity, real output and employment rise
+government spending (G) is a component of AD = C + I + G + (X−M)
+extra G raises aggregate demand directly
+the multiplier amplifies it: the initial spending becomes income, part of which is re-spent, generating further rounds of income
+with spare capacity, real output and employment rise — actual growth
 [/chain]
-Spending on infrastructure, education and research also raises *potential* growth: better capital and skills shift LRAS right — growth today and tomorrow.
-[diagram:keynesianCross {"kind":"multiplier"} Higher G raises equilibrium income by a multiple]
+[diagram:keynesianCross {"kind":"multiplier"} Higher government spending raises the aggregate expenditure line, increasing equilibrium national income by a multiple of the initial injection]
+Moreover, spending directed at infrastructure, education and research raises *potential* growth: better capital and human capital shift LRAS right, delivering growth today and higher capacity tomorrow.
+[diagram:ppc {"shift":"out","inside":true} Government spending can both move the economy from inside the PPC toward it (actual growth) and shift the frontier outward (potential growth)]
 ## Why "spend more, it's good for the country" does not follow automatically
 [eval]
-- **Capacity constraint**: with little spare capacity, extra spending raises prices, not output — demand-pull inflation; and sucks in imports, worsening the balance of payments and long-run competitiveness.
-- **What the money buys matters**: transfers and current consumption raise AD once; only investment-type spending (capital, education, skills, technology, access to finance/FDI) raises potential output. Growth also depends on the workforce and resources available to combine with the spending.
-- **Financing**: higher borrowing may raise interest rates and crowd out private investment; higher taxes cut C and incentives — the *net* AD effect can be small.
-- **Growth ≠ good for the country automatically**: it may bring inequality, environmental degradation and over-consumption of scarce resources; GDP growth is quantitative, welfare is not.
-- Government failure: projects chosen politically, waste, poor timing (lags mean stimulus can arrive pro-cyclically).
+- **Capacity constraint.** If the economy is near full employment with little spare capacity, extra spending raises the price level (demand-pull inflation) rather than real output, and sucks in imports — worsening the current account and long-run competitiveness.
+- **Composition of spending matters.** Transfers and current consumption raise AD only once; only *investment-type* spending (infrastructure, education, skills, technology) raises potential output. Growth also depends on the availability of complementary factors — capital, a skilled workforce, resources, access to finance and FDI, and the ability to combine them.
+- **Financing and crowding out.** A larger deficit may raise interest rates, crowding out private investment; financing by higher taxes reduces C and weakens incentives — so the *net* effect on AD can be much smaller than the gross injection.
+- **Government failure.** Projects may be chosen politically rather than on merit, be poorly executed, or arrive with the wrong timing (lags can make stimulus pro-cyclical).
+- **Growth is not unconditionally "good".** It may bring rising income inequality, environmental degradation and over-consumption of scarce, finite resources — so more spending is not automatically beneficial for the country's welfare, only for measured GDP.
+- **Multiplier size.** A large marginal propensity to withdraw (high saving, tax and import propensities) shrinks the multiplier, limiting the growth gain.
 [/eval]
 [verdict]
-Increased government spending *can* cause growth — powerfully so in a recession and durably when it builds capacity. But the argument's "therefore" fails: the effect depends on spare capacity, the type of spending, and how it is financed, and growth itself is not unconditionally "good". Agree only with heavy qualification.
+Increased government spending *can* cause economic growth — powerfully so in a recession with spare capacity, and durably when it builds productive capacity. But the argument's "therefore it is sensible to spend more" does not follow automatically: the effect depends on the level of spare capacity, the type of spending, how it is financed, and the risk of government failure — and growth itself is not unambiguously good once inequality and environmental costs are counted. Agree only with heavy qualification: spend more on productive investment when capacity allows, not spend more unconditionally.
 [/verdict]
 `,
 
 "s24a-q5": `
 [def]
-The **standard of living** — the material wellbeing of a population: real income per head plus non-material elements (health, education, working conditions, environment). National income statistics (GDP/GNI/NNI per capita) are the standard proxy. High- and low-income countries are distinguished by GNI per capita (World Bank bands).
+The **standard of living** — the overall material and non-material wellbeing of a population: real income and consumption *plus* health, education, working conditions, leisure and the environment. **National income statistics** (GDP, GNI or NNI per capita) are the standard money proxy for the material dimension. High- and low-income countries are distinguished by GNI per capita (the World Bank's income bands).
 [/def]
 ## What national income statistics can do
 [chain]
-real GNI per capita measures average command over goods and services
-converted at PPP rates, it allows cross-country comparison of real purchasing power
-strongly correlated with health, education and other welfare outcomes
-readily available, regularly updated, internationally standardised
+real GNI per capita measures the average command over goods and services
+converted at purchasing-power-parity (PPP) exchange rates, it allows comparison of real purchasing power across countries
+it correlates strongly with health, education and other welfare outcomes
+it is readily available, regularly updated and internationally standardised
 [/chain]
 ## Why low-vs-high income comparison is especially problematic
 [eval]
-- **Subsistence and informal sectors** — a large share of low-income countries' output is unrecorded (own-grown food, informal work) → their income is *understated*, exaggerating the gap.
-- **Data collection** is weaker in poor countries — wide error margins.
-- **Exchange-rate conversion** understates poor countries badly (non-traded services are cheap); PPP helps but PPP indices are themselves estimates.
-- **Distribution** — averages hide inequality; a high mean with extreme concentration can mean widespread poverty.
-- **Composition and context** — climate (heating needs), culture, leisure, home production, and what output *is* (investment vs consumption vs defence) differ systematically between rich and poor countries.
-- Non-material welfare (life expectancy, literacy, freedom, environment) is not captured at all.
+- **Subsistence and informal sectors.** A large share of low-income countries' output — own-grown food, informal work, barter — goes unrecorded, so their measured income is *understated*, exaggerating the apparent gap with rich countries.
+- **Data quality.** Statistical capacity is weaker in poorer countries, so their figures carry wide error margins and are revised heavily.
+- **Exchange-rate conversion.** Converting at market rates understates poor countries badly, because non-traded services (haircuts, local food) are far cheaper there; PPP conversion corrects for this, but PPP indices are themselves estimates with their own errors.
+- **Distribution.** Averages hide inequality — a high mean GNI with extreme concentration can coexist with mass poverty, so two countries with equal GNI per capita can have very different typical living standards.
+- **Composition and context.** What the output *is* matters (investment vs consumption vs defence), as do climate (heating/cooling needs), culture, home production and leisure — all of which differ systematically between rich and poor economies.
+- **Non-material welfare is excluded entirely** — life expectancy, literacy, political freedom, environmental quality and safety never enter the accounts, yet differ hugely between low- and high-income countries.
 [/eval]
-## Alternatives / complements
-HDI (income + health + education), MPI (breadth of deprivation), MEW, and specific social indicators give a fuller comparison; the income statistic is best used alongside them.
+## Alternatives and complements
+Composite indicators give a fuller comparison: **HDI** (income + health + education), the **MPI** (breadth of deprivation across health, education and living standards), and the **MEW** (GDP adjusted for leisure, home production and environmental damage), alongside specific social indicators (infant mortality, literacy).
 [verdict]
-National income statistics are a useful *starting point* — the correlation between income and welfare is real — but for low-vs-high income comparison the systematic biases (informal economies, conversion, distribution) are at their worst precisely there. Use real GNI per capita at PPP, and treat differences as indicative only, supplemented by composite indicators.
+National income statistics are a useful *starting point* for comparing living standards — the correlation between real income and welfare is genuine and the data are comparable at PPP. But precisely for low-vs-high income comparison the biases are at their most severe: informal economies, conversion distortions and distributional blindness all understate poor countries or mislead. Real GNI per capita at PPP should therefore be treated as indicative only, and supplemented with composite and non-monetary indicators (HDI, MPI) to reach a reliable comparison. Used alone it can seriously mislead; used alongside broader measures it remains informative.
 [/verdict]
 `,
 
 "s24b-q1": `
 ## (a) Internal economies of scale [3]
 [def]
-**Internal economies of scale** — a reduction in long-run average cost as the *firm itself* increases its output.
+**Internal economies of scale** — reductions in a firm's long-run average cost that result from an increase in the firm's *own* scale of output.
 [/def]
 [app]
-From the information: **technical economies** — better electrode design, battery assembly and chemistry allowing more efficient use of capital and labour as production expands; or **purchasing economies** — bulk-buying raw materials and capital equipment for battery production.
+From the information: **technical economies** — better electrode design, battery assembly and chemistry allow more efficient use of capital and labour as battery production expands; and/or **purchasing (bulk-buying) economies** — buying raw materials and capital equipment in bulk for large-scale battery production.
 [/app]
 ## (b) Minimum efficient scale and Table 1.1 [3]
 [def]
-**MES** — the first level of output on the LRAC curve at which further output no longer reduces average cost.
+**Minimum efficient scale (MES)** — the lowest level of output at which a firm's long-run average cost reaches its minimum; beyond MES, no further reduction in average cost is available.
 [/def]
 [app]
-Technology A: average cost still falling at 10m kwh (115→105→98→97) — MES **not** clearly reached (though nearly flat by 4–10m). Technology B: cost constant at $80 from 4m kwh (90→80→80) — MES **has** been reached at about 4m kwh.
+For **Technology A**, average cost is still falling at the largest output shown (115 → 105 → 98 → 97 US$/kwh at 0.5m → 10m kwh), so MES has *not* clearly been reached. For **Technology B**, cost is constant at $80 from 4m kwh onward (90 → 80 → 80), so MES *has* been reached at roughly 4m kwh.
 [/app]
 ## (c) Impact on the ICE labour market in southern Germany [6]
 [chain]
-demand for labour is derived from demand for the product
-ICE production ends → demand for ICE engineering skills collapses
-labour demand curve shifts left
-wages fall and employment falls — **structural/occupational unemployment**
-workers highly specialised and geographically concentrated → immobility worsens it; retraining needed
+demand for labour is a derived demand — derived from demand for the product
+the switch to EVs collapses demand for internal-combustion-engine (ICE) production
+the demand curve for ICE-producing labour shifts left
+the equilibrium wage falls and employment falls → structural (occupational) unemployment
+these workers are highly specialised and geographically concentrated, so immobility deepens the problem; retraining is needed to redeploy them
 [/chain]
-[diagram:sd {"dShift":"left","xlab":"Employment of ICE workers","ylab":"Wage rate","dLabel":"D","sLabel":"S"} Leftward shift of labour demand: wages and employment both fall]
+[diagram:sd {"dShift":"left","xlab":"Employment of ICE workers","ylab":"Wage rate","dLabel":"D=MRP","sLabel":"S"} A leftward shift in labour demand for ICE workers lowers both the wage and employment]
 ## (d) Macroeconomic effects for Saudi Arabia and Singapore [8]
 **Saudi Arabia** (45% of GNI from oil exports):
 [chain]
-EV switch cuts world oil demand
-exports fall → (X−M) falls → AD falls
-output and government revenue fall; multiplier effects follow
-government may raise G to offset, or restrict supply to hold up the oil price — final X−M effect indeterminate
+the global switch to EVs reduces world oil demand
+Saudi export revenue falls → (X−M) falls → AD falls
+output, incomes and government revenue fall, with multiplier effects
+the government may raise G to offset, or OPEC may restrict supply to prop up the oil price, so the net effect on (X−M) is indeterminate
 [/chain]
-**Singapore** (fuel duty ≈ 17% of petrol price):
+**Singapore** (fuel duty ≈ 17% of the petrol price):
 [chain]
-petrol/diesel sales fall → indirect tax receipts fall
-budget position worsens unless spending is cut or other taxes raised (e.g. on electricity or incomes)
-pattern of consumption shifts toward EVs and electricity
+falling petrol and diesel sales cut indirect-tax receipts
+the budget position worsens unless spending is cut or other taxes (on electricity or income) are raised
+the pattern of consumption shifts toward EVs and electricity
 [/chain]
 [eval]
-- Saudi Arabia: severity depends on finding **alternative export/tax bases** (diversification — tourism, petrochemicals) and on OPEC supply strategy.
-- Singapore: effect depends on **how EV electricity is generated** (if from oil, some demand persists) and on substitute revenue instruments (road pricing, EV taxes) — its diversified economy makes the shock far smaller than Saudi Arabia's.
+- **Saudi Arabia's severity depends on diversification** — whether it can develop alternative export and tax bases (tourism, petrochemicals) — and on OPEC's supply strategy; its heavy oil dependence makes the shock large and structural.
+- **Singapore's outcome depends on how EV electricity is generated** — if from oil, some demand persists — and on substitute revenue instruments (road pricing, EV taxes); its far more diversified economy makes the shock much smaller than Saudi Arabia's.
+- For both, the effect depends on the **time frame**: a gradual transition allows adjustment, whereas a rapid one concentrates the disruption.
 [/eval]
+[verdict]
+Both economies face negative demand and fiscal effects, but the scale differs sharply: Saudi Arabia's dependence on oil for nearly half its GNI makes the switch a major structural threat requiring diversification, whereas Singapore's diversified economy and replaceable tax base mean a more manageable fiscal adjustment.
+[/verdict]
 `,
 
 "s24b-q2": `
 [def]
-**Market failure** — the free market fails to allocate resources efficiently: at the margin MSB ≠ MSC, so total social welfare is not maximised. It can involve allocative inefficiency (wrong quantities — externalities, public goods, market power), productive inefficiency (output not at minimum cost), or information failure.
+**Market failure** — the free market fails to allocate resources so as to maximise total social welfare: at the margin MSB ≠ MSC. It can take the form of allocative inefficiency (wrong quantities — from externalities, public goods or market power), productive inefficiency (output not at minimum cost), or information failure.
 [/def]
-Meaning illustrated with a negative production externality — firms count only private costs, so market output exceeds the social optimum:
-[diagram:externality {"type":"negProd"} Market failure: MSC > MPC → over-production at Qm and a deadweight welfare loss]
+The meaning is best shown with a negative production externality — firms count only private costs, so market output exceeds the social optimum:
+[diagram:externality {"type":"negProd"} Negative production externality: MSC > MPC, so the market over-produces at Qm relative to Q*, creating a deadweight welfare loss]
 ## Policy 1: indirect taxation (for negative externalities)
 [chain]
-tax per unit ≈ MEC imposed on producers
-MPC shifts up toward MSC
-price rises, output falls toward Q*
-externality internalised; welfare loss removed
+a per-unit tax ≈ the marginal external cost is imposed on producers
+the private cost curve (MPC) shifts up toward MSC
+price rises and output falls toward the social optimum Q*
+the externality is internalised and the welfare loss shrinks — allocative efficiency improves
+tax revenue is raised for the government
 [/chain]
-[diagram:tax {} An indirect tax shifts supply up; output falls toward the social optimum]
+[diagram:tax {} An indirect tax shifts supply up by the tax per unit, moving output toward the social optimum and sharing the burden between consumers and producers]
 ## Policy 2: subsidy (for positive externalities / merit goods)
 [chain]
-positive externality → MSB > MPB → under-consumption
-subsidy lowers producers' costs / consumer price
-supply shifts down, price falls, output rises toward the social optimum
+where MSB > MPB (a positive externality), the market under-consumes
+a subsidy lowers producers' costs / the price consumers pay
+supply shifts down/right, price falls and output rises toward the social optimum
 [/chain]
-[diagram:subsidy {} A subsidy expands output of the under-provided good]
+[diagram:subsidy {} A subsidy shifts supply down by the subsidy per unit, expanding output of the under-provided good toward the social optimum]
 ## Evaluation
 [eval]
-- **Measurement**: the precise value of MEC/MEB is unknowable — the tax/subsidy may be set at the wrong size, correcting imperfectly or over-correcting (government failure).
-- **Subsidies are costly** — an opportunity cost of public funds requiring a value judgement against other uses; they are also politically hard to withdraw.
-- **PED matters** for taxes: inelastic demand → revenue but little quantity change; effects can take a long time where contracts/production processes are long.
-- Alternatives (regulation, permits, direct provision, advertising/information) may suit particular goods better; advertising is costly and its persuasive effect uncertain; direct provision risks state inefficiency.
-- Intervention *can* reduce inefficiency, but the **net** effect is not always positive — administration costs and distortions must be netted off.
+- **Measurement.** The precise value of the marginal external cost or benefit is unknowable, so the tax or subsidy may be set at the wrong size — correcting imperfectly or over-correcting (government failure).
+- **Subsidies are costly** — an opportunity cost of public funds requiring a value judgement against alternative uses; they are also politically difficult to withdraw once granted, and may subsidise inefficiency.
+- **Price elasticity of demand matters for taxes** — with inelastic demand, a tax raises revenue but changes quantity little, so the correction is weak; effects can also take a long time where production processes or contracts are long.
+- **Alternatives** — regulation, tradable permits, direct provision, information/advertising — may suit particular goods better; advertising is costly with uncertain persuasive effect, and direct provision risks state inefficiency.
+- **Regressiveness / distribution.** Indirect taxes fall proportionally harder on low-income households.
+- Intervention *can* reduce inefficiency, but the **net** effect is not always positive once administrative and distortionary costs are netted off — the case is strongest where the externality is large and reasonably measurable.
 [/eval]
 [verdict]
-Both taxes and subsidies can move output toward the social optimum and are the natural price-mechanism corrections. Their success is a matter of calibration and context; the case for intervention is strongest where the externality is large and measurable, weakest where information problems make government failure likely.
+Market failure exists in all economies because externalities, public goods, information failures and market power are pervasive. Taxes and subsidies are the natural price-mechanism corrections and can move output toward the social optimum, but their success is a matter of calibration and context: the case for intervention is strongest where the failure is large and measurable, and weakest where information problems make government failure as likely as improvement. Well-designed intervention improves welfare; poorly designed intervention can worsen it.
 [/verdict]
 `,
 
 "s24b-q3": `
 [def]
-**Supernormal (excess) profit** — profit above normal profit, where **normal profit** (the return just sufficient to keep the entrepreneur in the industry) is included in average cost. A firm therefore *continues to exist* in the long run whenever AR ≥ AC — supernormal profit is not required for survival, by definition.
+**Supernormal (excess) profit** — profit above normal profit, where **normal profit** (the minimum return needed to keep the entrepreneur in the industry — the opportunity cost of enterprise) is already included in average cost. A firm therefore *continues to exist* in the long run whenever AR ≥ AC, so supernormal profit is by definition not required for survival.
 [/def]
 ## Perfect competition
 [chain]
-short run: demand rises → price above AC → supernormal profit
-free entry → supply rises → price falls
-long run: AR = min AC — **normal profit only**
-firms continue to exist indefinitely on normal profit
+in the short run, a rise in demand can lift price above AC → supernormal profit
+free entry attracts new firms, market supply rises and price falls
+in the long run, AR = minimum AC → normal profit only
+firms continue to exist indefinitely on normal profit — supernormal profit is transitory and outside any individual firm's control
 [/chain]
-[diagram:pc {"profit":"super"} Short-run supernormal profit in perfect competition — transitory, competed away by entry]
-[diagram:pc {"profit":"normal"} Long-run equilibrium: existence with only normal profit]
-SNP in perfect competition is transitory and outside the firm's control; existence never depends on it. (Short-run survival tolerates even *losses* while AR ≥ AVC.)
+[diagram:pc {"profit":"super"} Short-run supernormal profit in perfect competition — competed away by entry, so it is transitory]
+[diagram:pc {"profit":"normal"} Long-run equilibrium: the firm survives earning only normal profit, at P = MC = minimum AC]
+Even in the short run, a competitive firm continues to produce while making a *loss* provided AR ≥ AVC (the shutdown rule), which further confirms that supernormal profit is not necessary for continued existence.
 ## Monopoly
 [chain]
-barriers to entry block the competitive erosion
-profit-maximising at MC = MR yields persistent supernormal profit
-but persistence is an *ability*, not a necessity
-a monopolist earning only normal profit (AR tangent to AC) still continues
+barriers to entry block the competitive erosion of profit
+a profit-maximising monopolist (MC = MR) can earn persistent long-run supernormal profit
+but persistence is an *ability*, not a *necessity* — a monopolist earning only normal profit (AR tangent to AC) also continues to exist
 [/chain]
-[diagram:monopoly {"profit":true} Monopoly can sustain supernormal profit in the long run — but does not need it to survive]
+[diagram:monopoly {"profit":true} A monopoly can sustain supernormal profit in the long run behind entry barriers — but it does not need it to survive]
 ## Evaluation
 [eval]
-- SNP has *functions* beyond survival: it funds **dynamic efficiency** (R&D, better techniques) — arguably necessary for long-run competitiveness even if not for existence.
-- A monopolist may deliberately forgo SNP — sales-revenue maximisation, limit pricing to deter entry, regulated prices, or natural-monopoly cost structures where SNP may not be earned at all.
-- In perfect competition, the *prospect* of short-run SNP is the signal driving entry/exit — necessary for the market mechanism, not for any single firm's existence.
-- Loss-making firms exit in the long run: the true survival condition is normal profit (AR ≥ AC), in both structures.
+- **Supernormal profit has functions beyond survival.** It funds **dynamic efficiency** — R&D, investment in better techniques and products — so it may be *necessary for long-run competitiveness and growth*, even though not for existence. This is the strongest sense in which the statement contains truth.
+- **Monopolists may deliberately forgo supernormal profit** — pursuing sales-revenue maximisation, using limit pricing to deter entry, or being subject to price regulation — and still survive.
+- **Natural monopoly / high fixed costs.** Where costs fall over the whole market, a firm may not earn supernormal profit at all yet remain the sole viable producer.
+- **In perfect competition the *prospect* of short-run supernormal profit** is what drives entry and exit — it is essential to the market mechanism as a signal, not to any single firm's existence.
+- The true long-run survival condition in *both* structures is normal profit (AR ≥ AC); firms making sustained losses exit.
 [/eval]
 [verdict]
-Supernormal profit is never *necessary* for continued existence in either structure — normal profit suffices, and that is precisely what perfect competition delivers in the long run. It is better seen as: transitory signal in perfect competition, sustainable option (and innovation fund) in monopoly.
+Supernormal profit is never *necessary* for the continued existence of firms in either perfect competition or monopoly — normal profit suffices, and that is exactly what perfect competition delivers in the long run. It is better understood as a transitory signal in perfect competition and a sustainable option (and innovation fund) in monopoly. The one defensible qualification is that supernormal profit may be necessary not for *survival* but for *dynamic efficiency* — the investment that keeps firms competitive over time.
 [/verdict]
 `,
 
 "s24b-q4": `
 [def]
-The 2022 inflation was **cost-push/imported**: pandemic and war disrupted supply, shifting AS left. The policy mix here is contradictory on its face — a **fiscal expansion** (tax cuts) alongside a **monetary contraction** (higher interest rates).
+The 2022 inflation was **cost-push / imported**: pandemic and war disrupted supply, shifting aggregate supply left. The policy mix described is internally contradictory — a **fiscal expansion** (tax cuts) alongside a **monetary contraction** (higher interest rates).
 [/def]
-[diagram:adas {"model":"keynesian","shift":"as-left"} The initial problem: supply disruption raises the price level and lowers output]
+[diagram:adas {"model":"keynesian","shift":"as-left"} The underlying problem: a leftward shift of AS raises the price level while lowering real output — supply-side inflation]
 ## The tax cuts
 [chain]
-lower taxes raise disposable income / retained profits
+lower taxes raise households' disposable income and firms' retained profits
 consumption and investment rise → AD shifts right
-with supply constrained, extra demand feeds mainly into prices
-inflation *worsens* — the fiscal arm pulls against the inflation objective
+because supply is constrained, the extra demand feeds mainly into higher prices, not output
+inflation *worsens* — so the fiscal arm pulls against the objective of controlling inflation
 [/chain]
-(Possible defence: cuts in *indirect* taxes lower costs/prices directly, and corporate tax cuts could eventually expand supply — but income-tax cuts are demand stimulus.)
+(A partial defence: cuts to *indirect* taxes lower costs and prices directly, shifting AS right, and corporate-tax cuts could eventually expand supply — but cuts to *income* tax are straightforward demand stimulus.)
 ## The higher interest rates
 [chain]
-borrowing dearer, saving more rewarded
-consumption (especially credit-financed) and investment fall
-exchange rate appreciates → import prices fall — directly attacks imported inflation
-AD growth slows; inflation pressure eases
+borrowing becomes dearer and saving more rewarding
+credit-financed consumption and investment fall
+the exchange rate appreciates → import prices fall, directly attacking the imported component of the inflation
+AD growth slows and inflationary pressure eases
 [/chain]
 ## Evaluation
 [eval]
-- The two policies **work against each other**: the net effect on AD (and hence on inflation) depends on relative sizes — the government cannot fine-tune knowing neither multiplier precisely.
-- Both act on **demand**, while the stated cause is **supply** disruption: even the coherent (monetary) arm reduces inflation only by creating slack — high output/unemployment cost per point of disinflation; it cannot restore lost supply.
-- **Time lags** (interest rates 12–24 months) mean effects may arrive after the supply shock has passed, destabilising rather than stabilising.
-- **Expectations** matter: contradictory signals undermine credibility, making inflation expectations — and hence wage claims — harder to anchor.
-- Higher rates raise mortgage and debt-service costs (briefly *measured* inflation may even rise) and depress long-run investment; the appreciation harms exporters.
+- **The two policies work against each other.** The net effect on AD — and hence on inflation — depends on their relative magnitudes, which the government cannot know precisely (it knows neither multiplier exactly), so the outcome is uncertain and could even be net expansionary.
+- **Both act on demand, but the cause is supply.** Even the coherent (monetary) arm reduces inflation only by creating slack — a high output/unemployment cost per point of disinflation — and cannot restore the lost supply of goods.
+- **Time lags.** Interest-rate effects take 12–24 months, so they may arrive after the supply shock has passed, destabilising rather than stabilising the economy.
+- **Expectations and credibility.** Sending contradictory signals (stimulating with one hand, tightening with the other) undermines the central bank's credibility, making inflation expectations — and hence wage claims — harder to anchor.
+- **Side-effects of higher rates.** Mortgage and debt-service costs rise (so measured inflation may briefly *rise*), long-run investment is depressed, and the appreciation harms exporters.
+- **The coherent alternative** would have been monetary restraint plus supply-side repair, with fiscal policy at most neutral rather than expansionary.
 [/eval]
 [verdict]
-The mix is poorly designed for inflation control: monetary tightening pulls the right way but at real cost, while tax cuts push inflation up. Unless the tax cuts were narrowly supply-targeted, the government's ability to control this largely cost-push inflation is weak — the coherent alternative was monetary restraint plus supply-side repair, with fiscal policy at most neutral.
+The mix is poorly designed for controlling this largely cost-push inflation: monetary tightening pulls in the right direction but at real cost, while the tax cuts push inflation *up*. Unless the tax cuts were narrowly targeted at production costs (indirect taxes), the government's ability to control inflation is weak — the two policies partly cancel out, both operate on demand when the problem is on the supply side, and the contradictory stance damages the expectations that matter most.
 [/verdict]
 `,
 
 "s24b-q5": `
 [def]
-**Globalisation** — the growth of worldwide trade links: flows of goods, services, capital and people, with production processes subdivided across countries (phones, cars, garments). A **low-income country** — GNI per capita below the World Bank threshold. **Standard of living** — material (real GNI per head and what it purchases) plus non-material (health, education, working conditions).
+**Globalisation** — the growth of worldwide economic links: flows of goods, services, capital and people, with production processes subdivided across countries (phones, cars, garments). A **low-income country** — one with GNI per capita below the World Bank threshold. **Standard of living** — material wellbeing (real GNI per head and what it buys) plus non-material wellbeing (health, education, working conditions, environment).
 [/def]
 ## Positive impacts
 [chain]
 FDI, aid and commercial finance fund resource extraction and manufacturing
-injection into the circular flow → multiplier raises incomes
-employment created; wages typically above local alternatives
+this injection into the circular flow raises incomes, with a multiplier effect
+employment is created, typically at wages above local alternatives
 export revenues fund imports of capital goods and essentials
 technology and skills transfer raise productivity
-potential growth: PPC shifts outward; tax base funds health and education
+potential growth follows — the PPC shifts outward — and a wider tax base funds health and education
 [/chain]
-[diagram:ppc {"shift":"out"} Investment and technology transfer raise long-run productive capacity]
+[diagram:ppc {"shift":"out"} Investment and technology transfer raise a low-income country's productive capacity — potential growth]
 ## Negative impacts
 [eval]
-- **Indigenous industry destroyed** by large-scale competition — job losses may exceed jobs created.
-- An MNC may become a **local monopoly**, exploiting consumers with higher prices and lower output.
-- **Transfer pricing** shifts profits to tax havens, gutting the tax base that should fund education and health.
-- Jobs created may be **low-skilled**, with senior roles filled by expatriates — little human-capital gain.
-- **Resource exploitation** can ignore local customs and environments (destruction of sacred sites, forced displacement).
-- Exposure to global shocks and volatile capital; private creditors resist debt relief when trouble hits (e.g. Sri Lanka).
-- Gains are unevenly distributed — GNI can rise while most living standards stagnate.
+- **Destruction of indigenous industry.** Large-scale foreign production can undercut and wipe out local firms; the resulting job losses may exceed the jobs created.
+- **Local monopoly power.** An MNC may become a dominant local supplier, exploiting consumers through higher prices and lower output.
+- **Transfer pricing.** Profits are shifted to low-tax havens, gutting the tax base that should fund education and health, so GNI gains less than GDP.
+- **Low-skilled jobs and expatriate management.** The jobs created may be low-skilled and insecure, with senior roles filled by expatriates, limiting human-capital gains.
+- **Resource exploitation and externalities.** Extraction can ignore local customs and cause environmental damage (pollution, displacement of communities); "dirty" industries may be exported to lax jurisdictions.
+- **Vulnerability and debt.** Exposure to volatile global capital and commodity prices, and reluctance of private creditors to grant debt relief in crises (e.g. Sri Lanka).
+- **Uneven distribution.** GNI can rise while most households' living standards stagnate.
 [/eval]
 [verdict]
-Globalisation offers a low-income country the fastest available route to higher living standards — capital, technology and market access it cannot generate internally — and the East Asian record shows the potential. But the outcome is conditional, not automatic: it depends on the type of activity (manufacturing with linkages vs enclave extraction), the state's bargaining power and tax enforcement, and policies that spread the gains. The likely impact is positive on average, with serious distributional and environmental caveats.
+Globalisation offers a low-income country the fastest available route to higher living standards — capital, technology and market access it cannot generate internally — and the record of East Asia and of manufacturing-led development shows the potential. But the outcome is *conditional, not automatic*: it depends on the type of activity (manufacturing with local linkages versus enclave extraction), the state's bargaining power and ability to tax, and policies that spread the gains and protect the environment. The likely impact on the standard of living is positive on average, but with serious distributional, environmental and dependency caveats that can, in poorly governed cases, leave a country little better off.
 [/verdict]
 `
 

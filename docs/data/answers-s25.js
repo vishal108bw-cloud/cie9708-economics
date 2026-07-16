@@ -3,444 +3,471 @@ window.ANSWERS = window.ANSWERS || {};
 Object.assign(window.ANSWERS, {
 
 "s25a-q1": `
-*(Most of this stimulus was removed from the published paper for copyright; answers follow the question stems and mark-scheme evidence points.)*
+*(Most of this stimulus was removed from the published paper for copyright; answers follow the question stems and mark-scheme evidence points — an article on government influence over economic outcomes.)*
 ## (a) Structural unemployment vs the natural rate [3]
 [def]
-**Structural unemployment** — workers' skills do not match the jobs available (or too few jobs exist in their industry): people seek work but lack the required skills as industries decline or change.
+**Structural unemployment** — unemployment arising when the skills of the workforce do not match the jobs available (or too few jobs exist in a worker's declining industry); people are seeking work but cannot find it because they lack the required skills or are in the wrong location/industry.
 [/def]
-It is **not the same** as the natural rate: the natural rate = structural **plus frictional** unemployment — structural unemployment is one component of it.
+It is **not the same** as the natural rate of unemployment: the natural rate is the sum of **structural *plus* frictional** unemployment (the unemployment remaining when the labour market is in equilibrium). Structural unemployment is therefore one *component* of the natural rate, not the whole of it.
 ## (b) How fiscal policy can affect unemployment [6]
 [def]
-**Fiscal policy** — the use of government spending and taxation to influence aggregate demand.
+**Fiscal policy** — the government's use of its spending and taxation to influence aggregate demand.
 [/def]
 [chain]
-government raises spending / cuts taxes
-AD = C+I+G+(X−M) rises, multiplied through the circular flow
-firms raise output to meet demand
-labour is derived demand → employment rises, cyclical unemployment falls
+the government raises spending and/or cuts taxes (expansionary fiscal policy)
+AD = C + I + G + (X−M) rises, amplified through the multiplier
+firms raise output to meet the higher demand
+labour is a derived demand, so employment rises and cyclical unemployment falls
 [/chain]
-[diagram:adas {"model":"keynesian"} Expansionary fiscal policy shifts AD right; with spare capacity output and employment rise]
-Targeted spending (training programmes, infrastructure in depressed regions) can also cut *structural* unemployment by raising skills and mobility — a supply-side effect of fiscal instruments.
+[diagram:adas {"model":"keynesian"} Expansionary fiscal policy shifts AD right; with spare capacity, output and employment rise with little price effect]
+Targeted spending — training programmes, infrastructure in depressed regions, employment subsidies — can also cut *structural* unemployment by raising skills and mobility, so fiscal instruments work on both demand-deficient and structural unemployment.
 ## (c) How 'green energy' policies changed 2015–2022 [3]
-At the 2015 Paris Agreement, high-income economies committed to increasing green-energy output and reducing fossil-fuel use. By 2022 the emphasis had shifted back to **economic growth**, supported by continued fossil-fuel energy production; the promised funds from rich to poor countries did not fully materialise, leaving poorer countries less able to cut CO₂ emissions.
+At the 2015 Paris Agreement, high-income economies committed to **increasing green-energy output and reducing fossil-fuel use**. By 2022 the emphasis had shifted back toward **economic growth**, supported by a continuation of fossil-fuel energy production; meanwhile the promised transfers of funds from rich to poor countries **did not fully materialise**, leaving poorer countries less able to cut CO₂ emissions.
 ## (d) Does the article justify "government intervention has little effect"? [8]
-Evidence **against** the conclusion (i.e. governments *did* affect outcomes):
-- The Russian government's war and gas cut-off drove the supply shock — a government action with enormous economic effect.
-- Central banks raised interest rates to fight inflation — intervention shaping outcomes.
-- Governments *chose* growth over green-energy funding — that choice changed the outcome.
+Evidence **against** the conclusion (governments clearly *did* affect outcomes):
+[app]
+- The Russian government's war and decision to cut gas supplies drove the entire supply shock — a government action with enormous economic effect.
+- Central banks raised interest rates to combat inflation — direct intervention shaping the outcome.
+- Governments chose to prioritise growth over funding green energy — a policy choice that changed the outcome.
+[/app]
 Evidence **for** the conclusion:
-- The article offers no evidence that supply-side policy caused Germany's low unemployment; the unemployment–fiscal policy link presented is weak.
-- Billions of private transactions dwarf government action — though whether this supports or contradicts the claim is unclear.
+[app]
+- The article offers no evidence that supply-side policy caused Germany's low unemployment; the unemployment–fiscal policy link it presents is weak.
+- It mentions billions of private transactions dwarfing government action — though whether this supports or contradicts the claim is ambiguous.
+[/app]
+[eval]
+- The evidence is **mixed and in places ambiguous**, and a single newspaper article is a **limited, potentially biased source** — it may select facts to fit its argument.
+- Several of the article's *own* examples (war, interest rates, spending priorities) show government decisions visibly changing outcomes, which undercuts its conclusion.
+[/eval]
 [verdict]
-The evidence is mixed and partly ambiguous; several of the article's own examples show government decisions (war, interest rates, spending priorities) visibly changing outcomes. The article does **not** provide sufficient evidence for its strong conclusion.
+The article does **not** provide sufficient evidence to justify the strong conclusion that government intervention has little effect on economic outcomes — indeed several of its own examples demonstrate the opposite. At most it shows that governments cannot *fully* control outcomes, which is a far weaker claim.
 [/verdict]
 `,
 
 "s25a-q2": `
 [def]
-An **indifference curve** joins bundles of two goods giving equal satisfaction (a map of them ranks utility ordinally); a **budget line** shows affordable bundles given income and prices. **Consumer equilibrium**: the highest IC attainable, at tangency with the budget line (MRS = price ratio).
+An **indifference curve** joins all bundles of two goods giving a consumer equal satisfaction (an indifference *map* ranks utility ordinally — higher curves mean more utility, and curves cannot cross); a **budget line** shows the affordable bundles given income and prices. **Consumer equilibrium** is the highest indifference curve attainable, reached where the budget line is tangent to it (marginal rate of substitution = price ratio).
 [/def]
 ## Using the model to explain a price change
 [chain]
-price of X falls
-budget line pivots outward around the Y-intercept
-new tangency on a higher indifference curve
-consumption of X changes — the **price effect**
-decompose: substitution effect (relative price, always toward cheaper X) + real-income effect (normal: more X; inferior: less X)
-plotting price–quantity pairs traces the individual demand curve
+the price of good X falls
+the budget line pivots outward around the Y-intercept (more X now affordable)
+the new tangency lies on a higher indifference curve — the consumer is better off
+the change in X consumed is the total **price effect**
+this decomposes into a **substitution effect** (X relatively cheaper → always more X, via a compensated budget line) and a **real-income effect** (higher purchasing power → more X if normal, less if inferior)
+plotting the resulting price–quantity pairs traces the individual demand curve
 [/chain]
-[diagram:indifference {"kind":"normal"} Price fall for a normal good: substitution (a→b) and income (b→c) effects both raise demand]
-[diagram:indifference {"kind":"giffen"} Giffen case: a perverse income effect can outweigh substitution — demand falls]
-The strength of the model is exactly this decomposition: it explains *why* demand curves slope down (and when they might not) using only ordinal preferences — no measurable utility required.
+[diagram:indifference {"kind":"normal"} Price fall for a normal good: the substitution effect (a→b) and income effect (b→c) both raise demand for X]
+[diagram:indifference {"kind":"giffen"} The Giffen case: a strong negative income effect outweighs the substitution effect, so a price fall *reduces* demand — an upward-sloping demand curve]
+The great strength of the model is precisely this decomposition: it explains *why* demand curves normally slope downward (and when they might not) using only *ordinal* preferences — no measurable ("cardinal") utility is required, unlike marginal utility theory.
 ## Evaluation
 [eval]
-- Rests on strong behavioural assumptions: consumers maximise satisfaction and can consistently rank all bundles — real choices show inconsistency, habit and impulse.
-- **Two goods only**: consumers actually weigh thousands of alternatives simultaneously; "good Y = all other goods" is a patch.
-- Indifference curves are **unobservable** — the analysis cannot be tested directly or used to predict specific magnitudes.
-- Tastes shift (advertising, fashion), changing the curves' shape mid-analysis; the model is static.
-- Assumes divisibility and no uncertainty — poor fit for lumpy or one-off purchases.
+- **Strong behavioural assumptions.** Consumers are assumed to maximise satisfaction and rank all bundles consistently (transitivity) — but real choices show inconsistency, habit, impulse and the influence of advertising, which can change the shape of the curves.
+- **Only two goods.** Consumers actually weigh thousands of goods simultaneously; treating "good Y" as "all other goods" is an artificial patch.
+- **Unobservable curves.** Indifference curves cannot be observed or measured, so the analysis cannot be tested directly or used to predict specific magnitudes of demand change.
+- **Static analysis.** Tastes shift over time (fashion, new information), moving the curves mid-analysis, so the model captures a snapshot, not a process.
+- **Divisibility and certainty.** It assumes goods are perfectly divisible and choices are made under certainty — a poor fit for lumpy, one-off purchases (a house, a car) made under uncertainty.
 [/eval]
 [verdict]
-Indifference analysis is the most rigorous available account of the price–demand relationship — superior to marginal utility theory because it needs no cardinal measurement and cleanly separates income from substitution effects. But it is an explanatory framework, not a predictive tool: its assumptions limit it to showing the *direction* and *logic* of responses rather than real-world magnitudes.
+Indifference-curve analysis is the most rigorous available account of the price–demand relationship — superior to marginal utility theory because it requires only ordinal ranking and cleanly separates the income and substitution effects, even explaining exceptional (Giffen) cases. But it is an *explanatory framework*, not a predictive tool: its restrictive assumptions (two goods, rational stable preferences, unobservable curves) confine it to showing the *direction* and *logic* of demand responses rather than their real-world magnitudes.
 [/verdict]
 `,
 
 "s25a-q3": `
 [def]
-A **takeover** — external growth where one firm buys control of another (unlike a merger, where two firms agree to unite). It may be **horizontal** (same stage/industry), **vertical** (forwards/backwards along the supply chain) or conglomerate.
+A **takeover** — a form of external growth in which one firm acquires control of another (as opposed to a **merger**, where two firms agree to unite into one new company). It may involve firms at different stages or the same stage of production — i.e. **horizontal** integration (same industry, same stage) or **vertical** integration (forwards toward the market, or backwards toward suppliers).
 [/def]
 ## The case for the statement
 [chain]
-horizontal takeover → larger scale
-economies of scale: technical, purchasing, financial, managerial
-average costs fall
-competitive pressure passes savings on → **lower consumer prices**
-larger market share + revenue → **higher profits**
+a horizontal takeover creates a larger firm
+economies of scale follow — technical, purchasing, financial, managerial
+long-run average costs fall
+competitive pressure passes the savings on → lower consumer prices
+a larger market share and higher total revenue → higher profits
 [/chain]
-Vertical integration adds further cost savings — backward integration secures inputs and captures the supplier's margin; forward integration secures outlets — again potentially lowering prices while raising profit.
+Vertical integration reinforces this: backward integration secures inputs and captures the supplier's margin, forward integration secures outlets — both can lower costs and, potentially, prices, while raising profit.
 ## Evaluation: why the outcome is not guaranteed
 [eval]
-- Cost savings **need not be passed on**: the takeover itself raises market share and monopoly power — the firm may restrict output and charge *higher* prices; consumers lose (allocative inefficiency).
-- Takeovers are **expensive** (premium over market value, integration costs) and often reduce long-run profits — the empirical record of failed acquisitions is long.
-- A larger organisation faces **managerial diseconomies**: communication problems and culture clashes raise costs, potentially raising prices too.
-- **Competition authorities** may intervene — price regulation, forced divestment, or blocking — limiting both the price and profit outcomes.
-- Effects differ by type: horizontal takeovers raise concentration most; conglomerate ones offer fewer synergies (mainly risk-spreading).
+- **Cost savings need not be passed on.** The takeover itself increases market power; the enlarged firm may restrict output and charge *higher* prices, so consumers lose (allocative inefficiency) even as profits rise — directly contradicting the "lower prices" claim.
+- **Takeovers are expensive and often fail.** A premium over market value plus integration costs mean many acquisitions *reduce* long-run profits; the empirical record of failed takeovers is long.
+- **Managerial diseconomies.** A much larger organisation can suffer communication problems and culture clashes that raise costs — and therefore prices — undermining both promised benefits.
+- **Competition-authority intervention.** Regulators may block the takeover, force divestment, or impose price regulation, limiting both the price and profit outcomes.
+- **Type of integration matters.** Horizontal takeovers raise concentration most (greatest efficiency *and* market-power potential); conglomerate takeovers offer fewer synergies (mainly risk-spreading), so the benefits vary.
+- **Objective of the firm.** If the acquirer pursues sales or revenue maximisation rather than profit maximisation, the additional-profit claim may not hold.
 [/eval]
 [verdict]
-A takeover *can* deliver both lower prices and higher profits when genuine scale economies exist and competition remains strong enough to pass savings on. But the statement asserts what must be proven: the same act that creates efficiencies also creates market power and integration risk. Desirability is case-by-case — which is exactly why merger review exists.
+A takeover *can* deliver both lower prices and higher profits — when genuine scale economies exist *and* competition remains strong enough to force savings through to consumers. But the statement asserts what must be proven: the very act that creates efficiencies also creates market power and integration risk, so the outcome is genuinely two-sided. Desirability is therefore case-by-case — which is exactly why merger and takeover review exists. The statement is true only conditionally, not in general.
 [/verdict]
 `,
 
 "s25a-q4": `
 [def]
-**Stagflation** — high inflation coinciding with recession/negative output gap (actual output below potential). It typically originates from a **cost-push/supply shock**: AS shifts left, raising prices *and* cutting output — which is why both problems appear together.
+**Stagflation** — the simultaneous occurrence of high inflation and a negative output gap (actual output below potential, i.e. recession/rising unemployment). It typically originates from a **cost-push / supply shock**: AS shifts left, which both raises the price level *and* lowers real output — which is precisely why the two problems appear together.
 [/def]
-[diagram:adas {"model":"keynesian","shift":"as-left"} A leftward AS shift produces stagflation: higher price level, lower output]
-## Fiscal policy and the dilemma
+[diagram:adas {"model":"keynesian","shift":"as-left"} A leftward AS shift produces stagflation: a higher price level and lower real output at the same time]
+## Fiscal policy and the core dilemma
 **Expansionary fiscal policy** (higher G, lower T):
 [chain]
 AD shifts right
-output gap closes, unemployment falls
-but demand pressure raises the price level further — inflation worsens
+the negative output gap closes and unemployment falls
+but the extra demand raises the price level further → inflation worsens
 [/chain]
-**Contractionary fiscal policy**:
+**Contractionary fiscal policy** (lower G, higher T):
 [chain]
 AD shifts left
 inflation eases
-but the negative output gap widens — recession deepens
+but the negative output gap widens and the recession deepens
 [/chain]
-Demand-side fiscal policy therefore **cannot solve both problems at once** — any AD movement helps one target and harms the other.
+So conventional (demand-side) fiscal policy **cannot solve both halves of stagflation at once** — any movement of AD helps one target while worsening the other. This is the fundamental limitation.
 ## Evaluation
 [eval]
-- The way out is the **supply side**: fiscal instruments used as supply-side policy — investment in productivity, infrastructure, training; cutting indirect taxes and regulation to lower production costs — shift AS right, reducing inflation *and* closing the gap simultaneously, though mainly in the long run.
-- Supply-side investment is slow, expensive, and new technology can raise unemployment in the short run; interim pain persists.
-- Expansionary fiscal policy financed by borrowing risks **crowding out** (higher interest rates depress private investment), muting the output gain.
-- Timing and measurement: output gaps are estimated with error; fiscal lags can make action pro-cyclical.
-- A pragmatic mix: modest targeted demand support + credible supply-side programme + monetary/expectations anchoring for the inflation half.
+- **The way out is the supply side.** Fiscal instruments used as *supply-side* policy — investment in productivity, infrastructure and training, or cutting indirect taxes and regulation to lower production costs — shift AS right, reducing inflation *and* closing the output gap simultaneously. But this works mainly in the long run.
+- **Supply-side fiscal measures are slow and costly**, and new technology can raise unemployment in the short run, so the interim pain persists.
+- **Crowding out.** Expansionary fiscal policy financed by borrowing may raise interest rates and depress private investment, muting the output gain.
+- **Measurement and timing.** Output gaps are estimated with error, and fiscal lags can make discretionary action pro-cyclical.
+- **A pragmatic mix** is usually best: modest, targeted demand support plus a credible supply-side programme, with monetary policy and expectations management anchoring the inflation side.
 [/eval]
 [verdict]
-Conventional (demand-side) fiscal policy is largely *ineffective* against stagflation — it faces a strict trade-off between its two symptoms. Fiscal policy is only effective here when redirected at aggregate supply; the short-run choice between inflation and output is unavoidable and political.
+Conventional demand-side fiscal policy is largely *ineffective* against stagflation because it faces a strict trade-off between its two symptoms — closing the output gap reignites inflation, and curbing inflation deepens the recession. Fiscal policy becomes effective only when redirected at *aggregate supply*, where it can address both problems together, but slowly and at fiscal cost. In the short run the choice between inflation and output is unavoidable and ultimately a political judgement about which is the more pressing problem.
 [/verdict]
 `,
 
 "s25a-q5": `
 [def]
-A **free trade area (FTA)** removes tariffs/quotas between members, each keeping its own external trade policy. A **customs union** adds a **common external tariff (CET)** and a shared trade policy toward non-members.
+A **free trade area (FTA)** removes tariffs and quotas on goods traded *between members*, while each member keeps its own independent external trade policy toward non-members. A **customs union** goes further: it also adopts a **common external tariff (CET)** and a shared trade policy toward the rest of the world.
 [/def]
 ## Benefits an FTA shares with a customs union
 [chain]
-internal tariffs abolished
-specialisation by comparative advantage; access to a larger market
-lower input costs, more competition, higher productivity
-**trade creation**: high-cost domestic output replaced by lower-cost partner output
-faster growth for members
+internal tariffs and quotas are abolished
+members specialise according to comparative advantage and gain access to a larger market
+lower input costs, more competition and higher productivity follow
+**trade creation** occurs — high-cost domestic production is replaced by lower-cost partner production, a welfare gain
+faster economic growth results for members
 [/chain]
-## Costs of a customs union the FTA avoids
-- **Loss of trade-policy sovereignty**: CET and external agreements are collective; an FTA member can still cut its own deals with outsiders.
-- **Trade diversion**: the CET can shift imports from cheap world producers to dearer partners — a welfare loss an FTA member can escape by keeping low external tariffs.
+## Costs of a customs union that an FTA avoids
+- **Loss of trade-policy sovereignty**: under a CET, external tariffs and trade agreements are set collectively, whereas an FTA member can still negotiate its own deals with non-members and set its own external tariffs.
+- **Trade diversion**: the CET can force members to switch imports from the cheapest world producer to a dearer partner — a welfare loss an FTA member can avoid by keeping low external tariffs.
 ## Why the statement overreaches
 [eval]
-- The FTA has its own cost the customs union avoids: **rules of origin**. Without a CET, imports would enter via the lowest-tariff member, so FTAs need costly documentation and border checks on where goods were made — friction the customs union eliminates.
-- Customs-union benefits an FTA does *not* fully capture: deeper integration attracts more **inward FDI** (one external border, one large single market), greater political stability and integration, and stronger collective bargaining power in trade negotiations.
-- Trade diversion can afflict FTAs too, if a member's own external tariffs are high; and customs unions often deploy non-tariff barriers that hurt everyone.
-- The comparison depends on the member: a country wanting independent trade deals values the FTA's freedom; a small economy may gain more from the union's collective weight.
+- **The FTA has its own distinctive cost: rules of origin.** Without a common external tariff, imports would enter the whole area via the member with the *lowest* external tariff, so FTAs require costly documentation and border checks to establish where goods were actually made — friction that a customs union eliminates. So the FTA does *not* avoid *all* the costs.
+- **Customs-union benefits an FTA cannot fully capture.** Deeper integration and a single external border attract more **inward FDI** (one large market, one trade policy), confer greater **collective bargaining power** in world trade negotiations, and support **frictionless internal borders** — benefits an FTA does not gain in full.
+- **Trade diversion can afflict FTAs too**, if a member's own external tariffs are high; and customs unions often deploy non-tariff barriers that harm all parties.
+- **It depends on the member's priorities.** A country wanting to run independent trade deals values the FTA's freedom; a small economy may gain more from a customs union's collective weight and FDI pull.
 [/eval]
 [verdict]
-The statement is at best half-true. An FTA does capture the core internal free-trade benefits while avoiding the CET's sovereignty cost and some diversion — but it pays with rules-of-origin friction and forgoes the deeper-integration benefits (FDI, bargaining power, frictionless borders) that only a customs union delivers. Neither "all the benefits" nor "none of the costs" survives scrutiny.
+The statement is at best half-true. An FTA does capture the core internal free-trade benefits (trade creation, larger markets, competition) while avoiding the customs union's loss of trade-policy sovereignty and some trade diversion — but it pays for this with rules-of-origin friction, and it forgoes the deeper-integration gains (FDI attraction, collective bargaining power, frictionless borders) that only a customs union delivers. Neither "all the benefits" nor "none of the costs" survives scrutiny; the best choice depends on the specific country's circumstances.
 [/verdict]
 `,
 
 "s25b-q1": `
 ## (a) Economic sustainability [2]
 [def]
-**Economic sustainability** — current economic activity that does not compromise the ability of future generations to meet their needs.
+**Economic sustainability** — current economic activity that does not compromise the ability of future generations to meet their own needs (in particular, that does not deplete the resource base or degrade the environment on which future output depends).
 [/def]
 [app]
-Example from the information: switching from coal to alternative/renewable fuel sources for electricity, protecting the environment for the future.
+Example from the information: switching from coal to alternative/renewable fuel sources for electricity, which reduces environmental damage and preserves resources for the future.
 [/app]
 ## (b) Effects on economies refusing to sign the carbon agreement [4]
-These countries are among the top coal producers.
-**Advantages of continuing with coal:** cheap power → maintains GDP/growth; reliable, storable supply → continuity of production and electricity supply matched to demand.
-**Disadvantages:** coal is finite — switching costs are only postponed; continued negative externalities (CO₂/greenhouse/toxic gases, lower air quality) harm health and impose future climate costs.
+These countries are among the world's top coal producers.
+[app]
+**Advantages of continuing with coal:** coal is a cheap power source, helping them maintain GDP and economic growth; it is a reliable, storable and manageable fuel, enabling continuity of production and matching electricity supply to demand.
+**Disadvantages:** coal is a finite resource, so the costs of switching are only postponed; and continued combustion produces negative externalities (CO₂, greenhouse and toxic gases, lower air quality) with health and climate costs falling on third parties.
+[/app]
 ## (c) Why is China 'a country of contradictions'? [4]
 [app]
-- China undermines the summit's aim: ~70% of its electricity comes from coal, it accounts for a large share of world emissions (~31%), and coal use was projected to hit record levels in 2022; it refused to sign, stating it would not sacrifice its high (8.3%) growth.
-- Yet simultaneously China is a world leader in **green technology** — investing in solar, wind and hydro, a leading user of electric cars and top manufacturer/exporter of wind turbines. Hence the contradiction: the biggest polluter and the biggest green investor at once.
+- China **undermines** the summit's aim: around 70% of its electricity comes from coal, it accounts for roughly 31% of world emissions, coal use was projected to hit record levels in 2022, and it refused to sign — stating it would not sacrifice its relatively high (8.3%) growth to cut coal dependence.
+- Yet China is **simultaneously a world leader in green technology** — investing heavily in solar, wind and hydro, a leading user of electric cars, and the top manufacturer and exporter of wind turbines.
+So it is both the largest coal polluter and the largest green investor at once — hence the contradiction.
 [/app]
 ## (d) Does continued coal use make allocative efficiency less likely? [10]
 [def]
-Private costs — costs paid by the producer; external costs — costs on third parties; **allocative efficiency** — output where MSB = MSC, maximising social welfare.
+**Private cost** — the cost paid by the producer; **external cost** — cost imposed on third parties; **social cost = private + external cost**. **Allocative efficiency** — output at the level where MSB = MSC, maximising total social welfare.
 [/def]
 [chain]
-burning coal emits greenhouse gases and pollutants — external costs
-MSC of coal-fired electricity exceeds MPC
-producers price on MPC → market output Qm exceeds the social optimum Q*
-welfare loss on units between Q* and Qm
+burning coal emits greenhouse gases and pollutants — external costs on third parties
+so the marginal social cost of coal-fired electricity exceeds its marginal private cost (MSC > MPC)
+producers set output on MPC, so the market output Qm exceeds the socially optimal output Q* (where MSB = MSC)
+on every unit between Q* and Qm, MSC > MSB — a deadweight welfare loss
 [/chain]
-[diagram:externality {"type":"negProd"} Coal-fired electricity: MSC > MPC, over-production at Qm, deadweight welfare loss]
+[diagram:externality {"type":"negProd"} Coal-fired electricity: MSC lies above MPC, so the market over-produces at Qm relative to Q*, creating a welfare loss and preventing allocative efficiency]
+[eval]
+- The scale is large — three countries alone produce 52% of coal CO₂ emissions — so the divergence between MSC and MPC is substantial.
+- The externality is **hard to value precisely**, so the exact size of Q* is uncertain.
+- If coal's price came to internalise the externality (via a carbon tax or permits), or if the cheapest alternative were so expensive that the MSB of cheap power were very high, the gap — and this conclusion — would narrow.
+[/eval]
 [verdict]
-Yes — continued coal use entrenches a gap between MSC and MPC (three countries alone produce 52% of coal CO₂), so the allocatively efficient output Q* is not achieved and efficiency becomes *less* likely the longer coal persists. Qualification: if coal's price came to internalise the externality (carbon tax/permits), or if the alternative were expensive enough that MSB of cheap power is very high, the gap — and the conclusion — would narrow.
+Yes — continued coal use entrenches a gap between marginal social and private cost, so the allocatively efficient output Q* is not achieved and allocative efficiency becomes *less* likely the longer coal persists. Only internalising the external cost (through carbon pricing) or switching to cleaner generation would move the market back toward Q*.
 [/verdict]
 `,
 
 "s25b-q2": `
 [def]
-A **monopoly** — a single/dominant seller behind high entry barriers, facing the market demand curve. Profit maximisation at MC = MR yields output Qm and price Pm above marginal cost.
+A **monopoly** — a single or dominant seller behind high entry barriers, facing the market demand curve. Profit-maximising where MC = MR, it produces a restricted output Qm and charges a price Pm that lies above marginal cost.
 [/def]
 [chain]
-output restricted to Qm where MC = MR
-price read off demand: Pm > MC
-consumer surplus transferred to profit; DWL created
-P > MC → allocative inefficiency; not at min AC → productive inefficiency; weak competition → X-inefficiency
+output is restricted to Qm where MC = MR
+price is read off the demand curve at Pm > MC
+consumer surplus is transferred to producer profit, and a deadweight loss is created
+P > MC means allocative inefficiency; production is not at minimum AC, so productive inefficiency; weak competition breeds X-inefficiency
 [/chain]
-[diagram:monopoly {"profit":true,"dwl":true} Monopoly equilibrium: restricted output, high price, supernormal profit, deadweight loss]
+[diagram:monopoly {"profit":true,"dwl":true} Monopoly equilibrium: restricted output Qm, high price Pm, supernormal profit, and a deadweight welfare loss triangle]
 ## Intervention options
-- **Taxation of monopoly profits** — recoups excess profit for the public.
-- **Maximum price (price cap)** at or near competitive levels — directly attacks the exploitation.
-- **Regulation/legislation** — competition law, breaking up or restricting market share, licensing.
-- Deregulation/opening entry to make the market contestable; nationalisation for natural monopolies.
+- **Taxation of monopoly profits** — captures excess profit for the public.
+- **Maximum price (price cap)** set near the competitive level — directly attacks high prices and can raise output.
+- **Regulation / competition law** — breaking up the firm, restricting market share, or licensing conduct.
+- **Deregulation / promoting contestability** — lowering entry barriers so the *threat* of entry disciplines the incumbent; **nationalisation** for natural monopolies.
 ## Evaluation: how far should government go?
 [eval]
-- Profit taxes may cut the **incentive to invest** and entrench X-inefficiency — the tax removes the reward without fixing the output restriction.
-- Maximum prices can cause **shortages** and underground markets if set below cost-covering levels, and regulators lack the information to find the "right" price.
-- **Natural monopoly**: forcing competition duplicates infrastructure and *raises* costs — regulation of a single provider beats fragmentation.
-- Breaking up a monopoly sacrifices **economies of scale**: smaller firms may have higher average costs, so prices could rise, not fall.
-- The premise isn't always true: monopolies may deliver **dynamic efficiency** (profit-funded R&D) and may not exploit consumers if the market is contestable or the firm pursues sales objectives. Intervention should be evidence-based, not automatic.
+- **Profit taxes may cut the incentive to invest** and entrench X-inefficiency — the tax removes the reward without fixing the output restriction that causes the harm.
+- **Maximum prices** can cause shortages and black markets if set below cost-covering levels, and regulators lack the information to identify the "right" price.
+- **Natural monopoly.** Where average costs fall over the whole market, forcing in competition duplicates infrastructure and *raises* costs — regulation of a single provider beats fragmentation.
+- **Economies of scale.** Breaking up a large monopolist sacrifices scale economies, so smaller successors may have *higher* average costs — prices could rise, not fall.
+- **The premise is not always true.** Monopolies may deliver **dynamic efficiency** (profit-funded R&D) and may not exploit consumers where the market is contestable or the firm pursues sales objectives — so intervention should be evidence-based, not automatic.
+- **Distribution vs efficiency.** Even where a monopoly is efficient, the transfer of surplus from consumers to shareholders may be judged inequitable, providing a separate (distributional) case for intervention.
 [/eval]
 [verdict]
-Intervention is justified to the extent that actual consumer harm (high prices, restricted output, no innovation offset) is demonstrated. The best-calibrated tools are contestability-enhancing measures and targeted price regulation for natural monopolies; blunt instruments (profit taxes, break-ups) risk destroying scale and dynamic benefits. Government *should* intervene — selectively, not reflexively.
+Government should intervene to the extent that *actual* consumer harm — high prices, restricted output, absence of innovation — can be demonstrated, and no further. The best-calibrated tools are contestability-enhancing measures and targeted price regulation of natural monopolies; blunt instruments such as profit taxes or break-ups risk destroying the scale and dynamic-efficiency benefits that large firms can bring. So the answer is a qualified "yes, but selectively" — the degree of intervention should match the evidence of harm, not be applied reflexively to all monopolies.
 [/verdict]
 `,
 
 "s25b-q3": `
 [def]
-An increase in **labour productivity** raises each worker's marginal physical product; since labour demand = **MRP = MP × MR**, the demand (MRP) curve shifts right in both market types. The question is where the shift delivers more.
+An increase in **labour productivity** raises each worker's marginal physical product; since the demand for labour is its **marginal revenue product (MRP = MPP × MR/price of output)**, higher productivity shifts the MRP (labour demand) curve to the right in *both* market types. The question is where that shift delivers a larger effect on wages and employment.
 [/def]
 ## Perfectly competitive labour market
 [chain]
-productivity rises → MRP shifts right
-firms hire more at the going wage; market demand rises
-market wage W* and employment L* both increase
-workers receive the full MRP — the productivity gain passes into wages
+productivity rises → the MRP curve shifts right
+firms hire more at the going wage, and market demand for labour rises
+the market wage W* and employment L* both increase
+each worker is paid the full MRP, so the whole productivity gain passes into wages
 [/chain]
-[diagram:labour {"type":"competitive"} Competitive market: a rightward MRP shift raises both W* and L* directly]
+[diagram:labour {"type":"competitive"} A competitive labour market: a rightward MRP shift raises both the wage W* and employment L* directly and fully]
 ## Imperfect (monopsony) labour market
 [chain]
-monopsonist hires where MCL = MRP, pays off the supply curve
-MRP shifts right → intersection with MCL moves right
-employment rises and the wage rises — but the wage stays **below** MRP
-part of the productivity gain is retained by the employer as surplus
+the monopsonist hires where MCL = MRP and pays a wage read off the (lower) supply curve
+a rightward MRP shift moves the MCL = MRP intersection right → employment and the wage rise
+but the wage remains *below* MRP, so only part of the productivity gain is passed to workers — the employer retains the rest as surplus
 [/chain]
-[diagram:labour {"type":"monopsony"} Monopsony: wage set below MRP — productivity gains are only partly passed to workers]
-So the *same* productivity increase generally produces a **larger wage/employment response in the competitive market**, because nothing wedges the wage away from MRP.
+[diagram:labour {"type":"monopsony"} Monopsony: the wage is set below MRP, so a productivity gain is only partly passed on to workers]
+So the *same* productivity increase generally produces a **larger wage and employment response in the perfectly competitive market**, because nothing wedges the wage away from MRP there.
 ## Evaluation
 [eval]
-- The comparison depends on **elasticities** of labour supply and the steepness of MCL: with elastic supply, even a monopsonist passes on much of the gain.
-- Perfect competition's assumptions (mobile, homogeneous labour, perfect knowledge) rarely hold — the "greater" impact is a benchmark result, not an observation.
-- Productivity is **hard to measure** (services, teamwork), so firms may not perceive or reward the MRP shift in either market.
-- If productivity rose through employer-funded **training**, the imperfect-market employer deducts the cost from the gains — limiting wage growth — and the resulting skill differentiation undermines the competitive model's homogeneity assumption anyway.
-- If productivity growth comes from **capital substitution**, employment can fall even as wages of the remaining workers rise, in both markets.
+- **Elasticities matter.** The comparison depends on the elasticity of labour supply and the steepness of the MCL curve; with elastic labour supply, even a monopsonist passes on much of the gain, narrowing the difference.
+- **Realism of perfect competition.** Its assumptions (mobile, homogeneous labour, perfect knowledge) rarely hold, so the "greater" result is a benchmark, not an observation.
+- **Measurement.** Productivity is hard to measure (services, teamwork), so firms may not perceive or reward the MRP shift in *either* market.
+- **Source of the productivity gain.** If it came from employer-funded *training*, the imperfect-market employer deducts the cost from the gain, limiting wage growth — and the resulting skill differentiation undermines the competitive model's homogeneity assumption anyway.
+- **Capital substitution.** If productivity rose through substituting capital for labour, employment can *fall* even as remaining workers' wages rise, in both markets.
 [/eval]
 [verdict]
-In theory, yes: the impact on both wages and employment is greater in a perfectly competitive labour market, because the wage tracks MRP one-for-one, whereas a monopsonist captures part of the gain. In practice the gap narrows with elastic labour supply, training costs and measurement problems — the direction of the difference is robust; its size is situational.
+In theory the impact on *both* wages and employment is greater in a perfectly competitive labour market, because the wage tracks MRP one-for-one there, whereas a monopsonist captures part of the gain and holds the wage below MRP. In practice the gap narrows with elastic labour supply, training costs and measurement problems: the *direction* of the difference is robust, but its *size* is situational.
 [/verdict]
 `,
 
 "s25b-q4": `
 [def]
-In the circular flow, **injections** J = I + G + X add spending; **withdrawals** W = S + T + M leak it out. Equilibrium income is where **J = W**; employment rises with output/income.
+In the circular flow, **injections** (J = I + G + X) add to spending while **withdrawals** (W = S + T + M) leak out of it. Equilibrium national income occurs where **J = W**, and the level of employment rises with output/income.
 [/def]
 ## Analysis
 [chain]
 interest rates fall
-borrowing cheaper → investment (I) rises; consumers borrow to spend more (S falls)
-mortgage payments fall → discretionary spending rises
-currency may depreciate → X rises
-J shifts up / W pivots down
-equilibrium income rises — **multiplied** (k = 1/(mps+mrt+mpm))
-higher output → labour demanded (derived demand) → employment rises
+borrowing becomes cheaper → investment (I) rises; consumers borrow to spend more (S falls)
+lower mortgage payments raise discretionary spending
+the currency tends to depreciate → exports (X) rise
+injections shift up / withdrawals pivot down
+equilibrium income rises by a MULTIPLE (k = 1/(mps+mrt+mpm))
+higher output raises the derived demand for labour → employment rises
 [/chain]
-[diagram:injWith {"shift":"up"} A fall in interest rates raises injections: equilibrium income rises from Y₁ to Y₂]
-The accelerator can amplify this: rising income induces further investment.
+[diagram:injWith {"shift":"up"} A fall in interest rates raises injections (I, and via depreciation X): equilibrium income rises from Y₁ to Y₂, raising employment]
+The accelerator can amplify this — rising income induces further investment, adding to the injection.
 ## Evaluation
 [eval]
-- **Depends on the starting point**: near full employment, extra monetary demand feeds prices (inflation), not jobs; the employment gain requires spare capacity.
-- **Cause of unemployment matters**: rate cuts do nothing for *structural* unemployment — skills mismatch is untouched by cheaper credit.
-- The **size of the effect** hinges on the marginal propensities (mps, mpc, mpm) that set the multiplier, and on confidence: in a downturn, firms may not invest at any rate ("pushing on a string").
-- **Side-effects**: depreciation raises import prices (cost-push inflation); cheap credit can inflate house prices with harmful long-run consequences.
-- **Time lags** — 12–24 months before the full effect; the economy may have moved on.
+- **Depends on the starting point.** Near full employment, the extra monetary demand feeds prices (inflation), not jobs; the employment gain requires genuine spare capacity.
+- **Cause of unemployment matters.** Lower rates do nothing for *structural* unemployment — skills mismatch is untouched by cheaper credit; supply-side policy is needed there.
+- **Size of the effect.** The multiplier depends on the marginal propensities to save, tax and import; and on business/consumer confidence — in a deep recession firms may not invest at any interest rate ("pushing on a string").
+- **Side-effects.** Depreciation raises import prices (cost-push inflation); cheap credit can inflate house prices, with harmful longer-run consequences.
+- **Time lags.** Monetary policy works with a 12–24 month lag, so the economy may have moved on by the time the full effect arrives.
+- **Exchange-rate channel** requires the Marshall–Lerner condition to hold for the export boost to raise net exports.
 [/eval]
 [verdict]
-Lower interest rates raise employment when unemployment is cyclical and capacity is spare — the injections/withdrawals framework shows the multiplied income gain clearly. The impact is weak or inflationary when unemployment is structural or the economy is near capacity; monetary policy is a demand tool, not a universal one.
+A fall in interest rates raises employment when unemployment is *cyclical* and there is spare capacity — the injections/withdrawals framework shows the multiplied rise in income and hence in derived labour demand clearly. But the effect is weak or purely inflationary when unemployment is structural or the economy is near capacity, and it is subject to confidence, lags and side-effects. Monetary policy is a demand-side tool that helps with demand-deficient unemployment, not a universal cure.
 [/verdict]
 `,
 
 "s25b-q5": `
 [def]
-**Globalisation** — freer trade, capital and labour movement and technology transfer. Living standards: GDP per capita plus infrastructure, housing, education, health, infant mortality.
+**Globalisation** — freer trade in goods and services, movement of capital and labour, and technology transfer that bind economies together. **Living standards** — GDP per capita *plus* infrastructure, housing, education, health and infant mortality. High- vs low-income countries are distinguished by GNI per capita.
 [/def]
 ## Benefits to both groups
 [chain]
 trade by comparative advantage raises real income everywhere
-high-income countries: cheap imports, larger export markets for services/high-tech, investment returns
-low-income countries: FDI, technology transfer, manufacturing jobs, remittances
-both gain in aggregate — the standard case for globalisation
+high-income countries gain cheaper imports, larger export markets for services/high-tech, and returns on overseas investment
+low-income countries gain FDI, technology transfer, manufacturing jobs and remittances
+both groups gain in aggregate — the standard case for globalisation
 [/chain]
 ## Why "equally beneficial" fails
 [eval]
-- **Different exposure**: low-income countries risk enclave extraction, transfer pricing, exploitation of labour/environment; high-income countries face manufacturing job losses to cheap imports — the *kinds* of gain and loss differ systematically.
-- **Use of the gains**: benefits translate into living standards only if invested (infrastructure, education). Some low-income states lack the institutions to convert gains into long-run improvement; rich countries typically convert more reliably.
-- **Within-country distribution**: in high-income economies gains accrue to skilled workers and capital owners while unskilled workers lose — average benefit masks harm; in low-income countries gains may concentrate in urban/export sectors.
-- Negative externalities of long-distance transport affect both, but climate damage falls disproportionately on poorer countries.
-- Measuring living standards is itself difficult — "equal benefit" is not even cleanly testable.
+- **Different exposure to costs.** Low-income countries risk enclave extraction, transfer pricing, and exploitation of labour and the environment; high-income countries face manufacturing job losses to cheap imports — so the *kinds* of gain and loss differ systematically between the two.
+- **Use of the gains.** Benefits translate into living standards only if invested in infrastructure, education and health. Some low-income states lack the institutions to convert gains into durable improvement, whereas rich countries typically convert more reliably.
+- **Within-country distribution.** In high-income economies the gains accrue to skilled workers and capital owners while unskilled workers lose — average benefit masks harm; in low-income countries gains may concentrate in urban/export sectors, bypassing the rural poor.
+- **Environmental incidence.** Negative externalities of long-distance transport affect both, but climate damage falls disproportionately on poorer countries.
+- **Measurement.** Living standards are themselves hard to measure, so "equal benefit" is not even cleanly testable.
+- **Historical evidence** shows radically unequal outcomes — East Asia was transformed while some low-income countries gained little — so the effect is plainly not equal across countries either.
 [/eval]
 [verdict]
-Globalisation is beneficial *on average* to both groups, but the benefits are unequal in size, kind and distribution — contingent on each country's institutions, policies and place in the global division of labour. Historically, some low-income countries (East Asia) gained transformationally while others gained little; within high-income countries the gains were real but unevenly shared. "Equally beneficial" is untenable.
+Globalisation is beneficial *on average* to both high- and low-income countries, but the benefits are unequal in size, kind and distribution — contingent on each country's institutions, policies and place in the global division of labour. Historically, some low-income countries (East Asia) gained transformationally while others gained little, and within high-income countries the gains were real but unevenly shared. The claim that the effect is *equally* beneficial to both groups is therefore untenable.
 [/verdict]
 `,
 
 "s25c-q1": `
 ## (a) What is included in the HDI [3]
-Three dimensions: **health** (life expectancy at birth), **education** (mean and expected years of schooling), and **income** (GNI per capita at PPP).
+The **Human Development Index** combines three dimensions: **health** (life expectancy at birth), **education** (mean years of schooling and expected years of schooling), and **income** (GNI per capita at PPP).
 ## (b) Division of labour and average costs in the RMG industry [3]
 [def]
 **Division of labour** — splitting production into specialised tasks (here 10+ processes: cutting, sewing zips, assembly, packaging).
 [/def]
 [chain]
-workers specialise in single tasks
-practice raises speed and skill → labour productivity rises
-more output per worker-hour
-**average total costs fall**
+workers specialise in single, repeated tasks
+practice raises their speed and skill → labour productivity rises
+more output is produced per worker-hour
+so average total costs fall
 [/chain]
 ## (c) Market structure of the RMG industry and long-run profits [6]
 [app]
-4000+ manufacturers, products differentiated by quality and delivery speed, supplying many buyers, with evidently easy entry: **monopolistic competition**.
+With 4000+ manufacturers, products differentiated by quality and delivery speed, many buyers and evidently easy entry, the RMG industry is best described as **monopolistic competition**.
 [/app]
 [chain]
-short-run profits attract entry (low barriers)
-each firm's demand (AR) shifts left as rivals multiply
-until AR is tangent to AC
-long run: **normal profits only**
+short-run supernormal profits attract new entrants (low barriers to entry)
+each firm's demand (AR) curve shifts left as rivals multiply
+this continues until AR is tangent to AC
+so in the long run firms earn **normal profit only**
 [/chain]
-[diagram:monopComp {"run":"long"} Monopolistic competition long run: AR tangent to AC — normal profit]
+[diagram:monopComp {"run":"long"} Monopolistic competition in long-run equilibrium: AR tangent to AC (normal profit), with output below minimum AC — excess capacity]
 ## (d) Enough evidence that living standards improved since 1971? [8]
 Living standards have **monetary** and **non-monetary** dimensions.
 [app]
-**Improvements in the article:** GNI per capita rose from $2342 to $5823 (constant 2017 PPP) — a 143% rise; HDI rose 0.49 → 0.66; agricultural output more than doubled with far fewer workers (productivity); net RMG exports of $23bn improved the trade balance and widened import options; 4.4m jobs (2.5m for women — inclusion).
-**Against:** air and water pollution from cotton chemicals and manufacturing (negative externalities); child labour allegations; poorly constructed factories (safety); loss of agricultural employment.
+**Improvements shown in the article:** GNI per capita rose from $2342 to $5823 (constant 2017 PPP) — a 143% rise; HDI rose 0.49 → 0.66; agricultural output more than doubled with far fewer workers (a productivity gain); net RMG exports of $23bn improved the trade balance and widened import options; 4.4m jobs were created, 2.5m for women (inclusion).
+**Evidence against / limits:** air and water pollution from cotton chemicals and manufacturing (negative externalities); allegations of child labour; poorly constructed factories (safety); and loss of agricultural employment (from 65% to 38% of the workforce).
 [/app]
+[eval]
+- The measured indicators point clearly upward, but the article gives **no information on housing, education quality or health outcomes** — key non-monetary components.
+- The negative externalities and labour abuses subtract from unmeasured welfare, so headline GNI/HDI overstate the true improvement.
+- Data cover national averages, hiding distribution.
+[/eval]
 [verdict]
-The measured indicators point clearly upward, but the article alone is **not sufficient**: it gives no information on housing, education quality or health outcomes, and the negative externalities and labour abuses subtract from unmeasured welfare. Improvement is probable; "enough evidence" — no.
+The measured indicators (GNI, HDI, jobs, trade) strongly suggest living standards have improved since 1971, but the article alone is **not sufficient** for a firm conclusion: it omits housing, health and education detail and distributional data, and the environmental and labour costs it records offset part of the gains. Improvement is *probable*, but "enough evidence" for certainty is lacking.
 [/verdict]
 `,
 
 "s25c-q2": `
 [def]
-**Productive efficiency** — output at minimum average cost; **allocative efficiency** — P (=MSB) equal to MC (=MSC), maximising total welfare.
+**Productive efficiency** — output produced at minimum average cost; **allocative efficiency** — output where price (= MSB) equals MC (= MSC), maximising total welfare. Together they define **economic efficiency**.
 [/def]
 ## The market case: efficiency without intervention
 [chain]
-perfect competition: free entry and price-taking
-long run: P = MC = min AC
-allocative and productive efficiency achieved by the invisible hand
-no government needed — in *this* model
+under perfect competition, free entry and price-taking behaviour
+in the long run firms are driven to P = MC = minimum AC
+allocative and productive efficiency are achieved by the "invisible hand"
+so, in this idealised model, no government is needed
 [/chain]
-[diagram:pc {"profit":"normal"} The benchmark: long-run perfect competition delivers both efficiencies]
-## Why the market economy fails to get there on its own
-- **Externalities**: pollution (MSC > MPC) → over-production; education/health (MSB > MPB) → under-consumption.
-[diagram:externality {"type":"negProd"} A negative externality: the unregulated market over-produces]
-- **Information failure**: merit goods under-produced, demerit goods over-consumed.
-- **Public goods**: free-riding → missing markets entirely.
-- **Monopoly power**: P > MC, restricted output, higher prices, consumer welfare loss.
-- **Factor immobility**: unemployment and lost output; **inequity**: the market's distribution may be unacceptable, prompting intervention on fairness grounds.
-Correction requires tools from the policy menu: indirect taxes/subsidies, price controls, quotas, regulation, direct provision, permits, property rights, information, nudges.
+[diagram:pc {"profit":"normal"} The benchmark: long-run perfect competition delivers both allocative and productive efficiency without intervention]
+## Why the market economy fails to reach efficiency unaided
+- **Externalities** — pollution (MSC > MPC) causes over-production; education and health (MSB > MPB) cause under-consumption.
+[diagram:externality {"type":"negProd"} A negative externality: the unregulated market over-produces relative to the social optimum]
+- **Information failure** — merit goods are under-produced, demerit goods over-consumed.
+- **Public goods** — non-excludability causes free-riding, so markets fail to form at all.
+- **Monopoly power** — P > MC, restricted output, higher prices and consumer-welfare loss.
+- **Factor immobility** — unemployment and lost output as resources cannot move to their best use.
+- **Inequity** — the market's distribution of income may be judged socially unacceptable, prompting intervention on fairness grounds even where allocation is efficient.
+Correcting these requires the policy toolkit: indirect taxes/subsidies, price controls, quotas, regulation, direct provision, permits, property rights, information and nudges.
 ## Evaluation
 [eval]
-- Intervention has an **opportunity cost** and its own failures: can the government measure the externality? Regulator capture, bureaucracy costs, political interference — government failure can exceed market failure.
-- Budget implications (subsidy costs, tax revenues) constrain what is feasible.
-- Some "failures" self-correct: contestability disciplines monopoly; Coasean bargaining internalises small-numbers externalities.
-- The realistic question is comparative: *which* allocation — imperfect market or imperfect intervention — comes closer to efficiency case by case.
+- **Intervention has an opportunity cost and its own failures.** Can the government measure the externality? Regulatory capture, bureaucratic cost and political interference mean **government failure** can exceed the market failure it was meant to cure.
+- **Budget implications** (subsidy costs, tax revenues) constrain what is feasible.
+- **Some failures self-correct.** Contestability disciplines monopoly; Coasean bargaining can internalise small-numbers externalities where property rights are clear.
+- **The realistic question is comparative** — which allocation, the imperfect market or the imperfectly corrected one, comes closer to efficiency, case by case.
 [/eval]
 [verdict]
-Pure market economies achieve efficiency only under assumptions no real economy satisfies; externalities, public goods and market power guarantee some inefficiency without intervention. But intervention is a scalpel, not a guarantee — efficiency is best approached by markets doing what they do well, with government correcting the specific, demonstrable failures.
+Pure market economies achieve efficiency only under assumptions no real economy satisfies; externalities, public goods and market power guarantee some inefficiency without intervention. But intervention is a scalpel, not a guarantee — it can fail as badly as the market. Efficiency is therefore best approached by letting markets do what they do well while government corrects the *specific, demonstrable* failures — not by wholesale intervention, and not by pure laissez-faire.
 [/verdict]
 `,
 
 "s25c-q3": `
 [def]
-**MRP theory**: labour demand = marginal revenue product = marginal physical product × price/MR of output. Combined with labour supply (population, age structure, education, migration, working conditions), it determines the wage: high MRP + scarce supply → high wages; low MRP + abundant supply → low wages.
+**MRP theory**: the demand for labour equals its **marginal revenue product** — marginal physical product × the marginal revenue (price) of the output: MRP = MPP × MR. Combined with labour supply (population, age structure, education, migration, working conditions), it determines the wage: high MRP with scarce (inelastic) supply produces high wages; low MRP with abundant supply produces low wages.
 [/def]
 [chain]
-worker's output valued in the product market
-firm hires until MRP = wage
-occupations with productive workers making valuable output pay more
+a worker's output is valued in the product market
+the firm hires until MRP = the wage
+occupations with productive workers making highly valued output can command higher wages
 supply-side scarcity (long training, rare talent) amplifies the differential
 [/chain]
-[diagram:labour {"type":"competitive"} Wage = intersection of MRP (demand) and labour supply]
-So MRP explains much: surgeons vs cleaners, skilled premiums, why wages rise with productivity and product prices.
+[diagram:labour {"type":"competitive"} The wage is set where MRP (labour demand) meets labour supply]
+So MRP explains a great deal: the pay gap between surgeons and cleaners, the skilled-labour premium, and why wages rise with productivity and with the price of the product.
 ## Where MRP fails to explain wages
 [eval]
-- Assumes **perfect competition** in labour and product markets — rarely true. **Monopsony** pays below MRP; **trade unions** push wages above the competitive level; **minimum wages** and staffing regulations set pay by law, not marginal product.
-- **MRP is often unmeasurable**: output is collaborative (who produced what?), many services have no market price (health outcomes, teaching) — employers cannot equate what they cannot observe.
-- **Discrimination and market segmentation** create differentials MRP cannot justify — equal products, unequal pay.
-- Public-sector pay, custom and bargaining power shape large parts of the wage structure.
-- Differences in **capital equipment** mean identical workers have different MRPs for reasons external to them.
+- **It assumes perfect competition** in both labour and product markets — rarely true. **Monopsony** employers pay *below* MRP; **trade unions** push wages *above* the competitive level; **minimum wages** and staffing regulations set pay by law, not by marginal product.
+- **MRP is often unmeasurable.** Output is collaborative (who produced what?), and many services have no market price for their output (healthcare outcomes, teaching), so employers cannot equate a wage to something they cannot observe.
+- **Discrimination and labour-market segmentation** create differentials MRP cannot justify — equal products, unequal pay.
+- **Institutions and custom** — public-sector pay scales, bargaining power, social norms — shape large parts of the wage structure.
+- **Capital equipment.** Two identical workers can have different MRPs simply because one works with better capital — a factor external to the worker.
 [/eval]
 [verdict]
-MRP theory is the right *foundation* — no account of wages works without productivity and output value — but it "always explains" only in a perfectly competitive world with measurable output. Real wage differences reflect MRP *plus* market power, institutions, measurement gaps and discrimination; the theory explains the tendency, not every observed wage.
+MRP theory is the right *foundation* — no account of wages can dispense with productivity and the value of output — but it "always explains" wage differences only in an idealised, perfectly competitive world with measurable output. Real wage differences reflect MRP *plus* market power (monopsony, unions), institutions, measurement problems and discrimination. The theory explains the underlying tendency and the broad pattern, not every observed wage.
 [/verdict]
 `,
 
 "s25c-q4": `
 [def]
-An **open economy** has a significant foreign-trade sector: AD = C+I+G+(X−M). Falling export demand cuts X, so AD falls, with multiplied effects on output and employment, and the current account worsens.
+An **open economy** has a significant foreign-trade sector: AD = C + I + G + (X−M). A fall in demand for exports cuts X, so AD falls, with multiplied effects on output and employment, and the current account worsens.
 [/def]
 ## What monetary policy can do
 [chain]
-cut interest rates (or expand the money supply)
-capital outflows → **exchange rate depreciates**
-exports cheaper abroad, imports dearer at home
-X recovers, M falls — AD supported through the trade channel
+the central bank cuts interest rates (or expands the money supply)
+capital tends to flow out, so the exchange rate DEPRECIATES
+exports become cheaper abroad and imports dearer at home
+X recovers and M falls — AD is supported through the trade channel
 [/chain]
-Also the domestic transmission mechanism: cheaper credit boosts C and I, offsetting the demand shortfall even if exports stay weak. (Under a fixed system the government could devalue directly.)
-## Evaluation: "alone will solve"
+[diagram:exchangeRate {"sShift":"right"} Lower interest rates weaken the currency (supply of the currency shifts right), cheapening exports and supporting export demand]
+The domestic transmission mechanism also helps: cheaper credit raises C and I, offsetting the demand shortfall even if exports stay weak. (Under a fixed system the government could devalue directly.)
+## Evaluation: "monetary policy alone will solve"
 [eval]
-- **Elasticities**: the depreciation helps only if Marshall–Lerner holds (PEDx+PEDm > 1); in the short run the J-curve makes things *worse* before better.
-- The **cause** of falling export demand matters: if world income has fallen or preferences shifted, cheaper prices help little — monetary policy cannot restore foreign demand for products nobody wants; supply-side policy (quality, productivity, subsidies, diversification) targets that.
-- **Conflicts with other aims**: depreciation raises import prices → inflation; low rates risk house-price bubbles; if inflation forces later tightening, the export gain reverses.
-- Transmission is uncertain and lagged; at very low rates, further cuts do little ("pushing on a string").
-- A policy mix — monetary support + fiscal stimulus for domestic demand + supply-side competitiveness reform — dominates any single tool.
+- **Elasticities.** The depreciation helps the trade balance only if the Marshall–Lerner condition holds (PEDx + PEDm > 1); in the short run the J-curve means the current account *worsens* before improving.
+[diagram:jcurve {} The J-curve: after depreciation the current account deteriorates before it improves as volumes adjust]
+- **The cause of falling exports matters.** If world income has fallen or tastes have shifted away from the product, cheaper prices help little — monetary policy cannot restore foreign demand for goods people no longer want; supply-side policy (quality, productivity, diversification) targets that.
+- **Conflicts with other objectives.** Depreciation raises import prices → inflation; very low rates risk asset-price bubbles; if inflation later forces tightening, the export gain reverses.
+- **Transmission is uncertain and lagged**, and at very low rates further cuts do little ("pushing on a string").
+- **A policy mix dominates.** Monetary support plus fiscal stimulus for domestic demand plus supply-side competitiveness reform beats any single tool.
 [/eval]
 [verdict]
-Monetary policy can cushion the demand shock and, via depreciation, partially restore exports — but "alone will solve" is too strong. It buys time and offsets, subject to elasticities and inflation costs; the underlying competitiveness or world-demand problem needs supply-side and possibly fiscal support.
+Monetary policy can cushion the demand shock and, via depreciation, partially restore exports — but "alone will solve" is too strong. It buys time and provides an offset, subject to trade elasticities, the J-curve delay and inflation costs. If the underlying problem is a loss of competitiveness or a fall in world demand, monetary policy cannot fix it unaided; supply-side and possibly fiscal support are needed alongside.
 [/verdict]
 `,
 
 "s25c-q5": `
 [def]
-**Potential economic growth** — an increase in the economy's productive capacity: rightward shift of LRAS / outward shift of the PPC (contrast actual growth, which uses existing capacity).
+**Potential economic growth** — an increase in the economy's productive capacity: a rightward shift of LRAS / an outward shift of the PPC (in contrast to actual growth, which uses up existing spare capacity).
 [/def]
-[diagram:adasGrowth {} Potential growth: LRAS shifts right]
-[diagram:ppc {"shift":"out"} Equivalent PPC view: the frontier moves outward]
-## How to increase it — more/better factors of production
-- **Education and training** — raises labour quality/productivity (human capital).
-- **Investment in capital and R&D** — more and better machines, technology; tax incentives for private investment.
-- **Infrastructure investment** — transport, energy, digital: raises whole-economy productivity.
-- **Labour supply measures** — increased net migration, higher participation, later retirement.
-- **Market reforms** — privatisation, competition policy, deregulation: efficiency incentives.
-- **Attracting FDI/MNCs** — imported capital, technology and skills.
-(Analysis of any two in depth: e.g. education → higher MP of labour → LRAS right, after a long lag; FDI → capital stock and technology transfer → immediate capacity effect but repatriated profits.)
+[diagram:adasGrowth {} Potential growth shown as a rightward shift of LRAS — the full-employment level of output rises]
+[diagram:ppc {"shift":"out"} The equivalent PPC view: the production frontier itself moves outward]
+## How to increase potential growth — more and better factors of production
+- **Education and training** — raise labour quality and productivity (human capital).
+- **Investment in capital and R&D** — more and better machines and technology; tax incentives for private investment.
+- **Infrastructure investment** — transport, energy, digital networks raise whole-economy productivity.
+- **Labour-supply measures** — higher net migration, greater participation, later retirement.
+- **Market reforms** — privatisation, competition policy, deregulation to sharpen efficiency incentives.
+- **Attracting FDI / MNCs** — imported capital, technology and skills.
+(Full analysis of any two: e.g. education raises the marginal product of labour, shifting LRAS right after a long lag; FDI transfers capital and technology, adding capacity quickly but with profits later repatriated.)
 ## Evaluation
 [eval]
-- **Finance constraint**: government spending on education/infrastructure is limited by borrowing capacity — higher debt can raise interest rates (crowding out) and deter lenders.
-- **Time lags**: education pays off over decades; infrastructure over years — governments with electoral horizons underinvest.
-- **Factor shortages**: policies fail if labour, raw materials or complementary resources are unavailable.
-- **Political constraints**: labour-market reform and privatisation face union/industrial resistance; privatisation can create exploitative private monopolies rather than efficiency.
-- **Environmental impact**: capacity growth that depletes resources may not be sustainable — potential growth should be judged net of environmental cost.
-- Migration raises capacity but is politically contested and may strain services short-term.
+- **Finance constraint.** Government spending on education and infrastructure is limited by borrowing capacity — higher debt can raise interest rates (crowding out) and deter lenders.
+- **Time lags.** Education pays off over decades and infrastructure over years, so governments with short electoral horizons tend to under-invest.
+- **Factor shortages.** Policies fail if the complementary labour, raw materials or resources are unavailable.
+- **Political constraints.** Labour-market reform and privatisation face union and industrial resistance; privatisation can create exploitative private monopolies rather than efficiency.
+- **Environmental sustainability.** Capacity growth that depletes resources or degrades the environment may not be sustainable — potential growth should be judged net of environmental cost.
+- **Migration** raises capacity but is politically contested and can strain services in the short run.
 [/eval]
 [verdict]
-Potential growth comes from the quantity and quality of factors and the efficiency with which they combine. The most reliable package pairs interventionist supply-side investment (education, infrastructure, R&D) with market incentives and openness to FDI — accepting that results are slow, fiscally constrained, and worth pursuing only in environmentally sustainable form.
+Potential growth comes from raising the quantity and quality of factors of production and the efficiency with which they are combined. The most reliable package pairs interventionist supply-side investment (education, infrastructure, R&D) with market-based incentives and openness to FDI — while accepting that results are slow, fiscally constrained and worthwhile only in an environmentally sustainable form. No single measure suffices; a sustained, coordinated supply-side strategy is required.
 [/verdict]
 `
 
